@@ -2294,9 +2294,17 @@
         "title": "U podłoża",
         "intro": "Co detranzycjoniści często odkrywają pod swoją dysforią: trauma, autyzm, seksualność, seksizm i zdrowie psychiczne."
       },
-      "transitioning": {
-        "title": "Tranzycja",
-        "intro": "Tranzycja społeczna, hormony i operacje, oraz jak udzielana jest na nie zgoda."
+      "social": {
+        "title": "Przejście społeczne",
+        "intro": "Nowe imiona, zaimki, bindowanie i passing, w domu i w szkole, oraz jak przejście społeczne prowadzi do medykalizacji."
+      },
+      "hormones": {
+        "title": "Hormony i blokery",
+        "intro": "Blokery pokwitania i hormony przeciwnej płci: jak działają, co jest trwałe i jak udziela się na nie zgody."
+      },
+      "surgery": {
+        "title": "Operacje",
+        "intro": "Każda operacja tranzycyjna, od mastektomii i histerektomii po waginoplastykę i feminizację twarzy, oraz co mówią o nich osoby detranzycjonujące."
       },
       "doubt": {
         "title": "Wątpliwości",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "Szerszy obraz",
         "intro": "Historia, dowody, polityka i skandale stojące za medycyną genderową młodzieży oraz jak media to relacjonują."
+      },
+      "media": {
+        "title": "Media i debata publiczna",
+        "intro": "Jak detranzycja jest relacjonowana, dyskutowana i krytykowana, online i offline."
       },
       "lawAndRights": {
         "title": "Prawo i pozwy",

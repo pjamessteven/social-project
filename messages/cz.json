@@ -2292,9 +2292,17 @@
         "title": "Pod povrchem",
         "intro": "Co detranzienti často nacházejí pod svou dysforií: trauma, autismus, sexualita, sexismus a duševní zdraví."
       },
-      "transitioning": {
-        "title": "Tranzice",
-        "intro": "Sociální tranzice, hormony a operace a jak k nim dáváme souhlas."
+      "social": {
+        "title": "Sociální přechod",
+        "intro": "Nové jména, zájmena, stahování a vnímání, doma i ve škole, a jak sociální přechod vede k lékařským zásahům."
+      },
+      "hormones": {
+        "title": "Hormony a blokátory",
+        "intro": "Blokátory puberty a křížové hormony: co dělají, co je trvalé a jak se k nim dává souhlas."
+      },
+      "surgery": {
+        "title": "Chirurgie",
+        "intro": "Každý chirurgický zákrok, od mastektomie a hysterektomie po vaginoplastiku a feminizaci obličeje, a co o nich říkají detranzitoři."
       },
       "doubt": {
         "title": "Pochybnosti",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Širší souvislosti",
         "intro": "Historie, důkazy, politika a skandály za genderovou medicínou mládeže a jak ji média pokrývají."
+      },
+      "media": {
+        "title": "Média a veřejná debata",
+        "intro": "Jak se o detranzici informuje, diskutuje a jak se proti ní bojuje, online i offline."
       },
       "lawAndRights": {
         "title": "Právo a žaloby",

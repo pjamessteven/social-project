@@ -2292,9 +2292,17 @@
         "title": "Pinnan alla",
         "intro": "Mitä detransitioituneet usein löytävät dysforian takaa: trauma, autismi, seksuaalisuus, seksismi ja mielenterveys."
       },
-      "transitioning": {
-        "title": "Transitio",
-        "intro": "Sosiaalinen transitio, hormonit ja leikkaukset sekä niihin suostumisen ehdot."
+      "social": {
+        "title": "Sosiaalinen transitio",
+        "intro": "Uudet nimet, pronominit, rintojen sitoaminen ja 'passaaminen', kotonakin ja koulussa, sekä sosiaalisen transitioon liittyvät lääketieteelliset vaiheet."
+      },
+      "hormones": {
+        "title": "Hormonit ja estolääkkeet",
+        "intro": "Murrosiän estolääkkeet ja ristisukupuolihormonit: mitä ne tekevät, mikä on pysyvää ja miten niihin annetaan suostumus."
+      },
+      "surgery": {
+        "title": "Leikkaukset",
+        "intro": "Jokainen transitioleikkaus, masektomiasta hysterektomiaan, vaginoplastiasta kasvofeminisaatioon, sekä detransitioituneiden kokemukset niistä."
       },
       "doubt": {
         "title": "Epäily",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Laajempi kuva",
         "intro": "Nuorten sukupuolilääketieteen tausta: historia, tutkimus, politiikka ja skandaalit sekä median käsittely."
+      },
+      "media": {
+        "title": "Media ja julkinen keskustelu",
+        "intro": "Miten detransitiota uutisoidaan, siitä kiistellään ja sitä vastustetaan, sekä verkossa että sen ulkopuolella."
       },
       "lawAndRights": {
         "title": "Laki ja oikeusjutut",

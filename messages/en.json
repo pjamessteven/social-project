@@ -2292,13 +2292,21 @@
         "title": "Underneath",
         "intro": "What detransitioners often find beneath their dysphoria: trauma, autism, sexuality, sexism and mental health."
       },
-      "transitioning": {
-        "title": "Transitioning",
-        "intro": "Social transition, hormones and surgery, and how consent to them is given."
+      "social": {
+        "title": "Social transition",
+        "intro": "New names, pronouns, binding and passing, at home and at school, and how social transition leads on to medicine."
+      },
+      "hormones": {
+        "title": "Hormones and blockers",
+        "intro": "Puberty blockers and cross-sex hormones: what they do, what lasts, and how consent to them is given."
+      },
+      "surgery": {
+        "title": "Surgery",
+        "intro": "Each transition surgery, from mastectomy and hysterectomy to vaginoplasty and facial feminisation, and what detransitioners say about them."
       },
       "doubt": {
         "title": "Doubt",
-        "intro": "Why people stop: distress that persisted, moments of realisation, and new explanations."
+        "intro": "Distress that persisted, moments of realisation, health problems, wanting children, and new ways of understanding dysphoria."
       },
       "comingBack": {
         "title": "Coming back",
@@ -2306,7 +2314,7 @@
       },
       "whatRemains": {
         "title": "What remains",
-        "intro": "Changes that last, and how people live with them."
+        "intro": "Voice, fertility, sexual function, bones and other effects that don't reverse, and how people cope with them."
       },
       "healing": {
         "title": "Healing",
@@ -2318,7 +2326,11 @@
       },
       "biggerPicture": {
         "title": "The bigger picture",
-        "intro": "The history, evidence, policy and scandals behind youth gender medicine, and how the media covers it."
+        "intro": "Where gender medicine came from, what the research shows, how countries are changing course, and the scandals along the way."
+      },
+      "media": {
+        "title": "Media and public debate",
+        "intro": "How detransition is reported, argued over and pushed back against, online and off."
       },
       "lawAndRights": {
         "title": "Law and lawsuits",

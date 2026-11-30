@@ -2292,9 +2292,17 @@
         "title": "Altında yatan",
         "intro": "Detransition yapanların disforilerinin altında sık buldukları: travma, otizm, cinsellik, cinsiyetçilik ve ruh sağlığı."
       },
-      "transitioning": {
-        "title": "Transition yapmak",
-        "intro": "Sosyal transition, hormonlar ve ameliyatlar ile bunlara nasıl rıza gösterildiği."
+      "social": {
+        "title": "Sosyal geçiş",
+        "intro": "Yeni isimler, zamirler, sargılama ve geçiş yapma, evde ve okulda, ve sosyal geçişin tıbbi sürece nasıl yol açtığı."
+      },
+      "hormones": {
+        "title": "Hormonlar ve blokerler",
+        "intro": "Ergenlik blokerleri ve karşı cins hormonları: ne yaptıkları, kalıcı etkileri ve nasıl onay alındığı."
+      },
+      "surgery": {
+        "title": "Cerrahi müdahaleler",
+        "intro": "Mastektomiden histerektomiye, vajinoplastiden yüz feminizasyonuna kadar her geçiş ameliyatı ve detransiyonerlerin bu konudaki görüşleri."
       },
       "doubt": {
         "title": "Şüphe",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Büyük resim",
         "intro": "Gençlik cinsiyet tıbbının arkasındaki tarih, kanıtlar, politikalar ve skandallar ile medyanın bunu nasıl ele aldığı."
+      },
+      "media": {
+        "title": "Medya ve kamuoyu tartışmaları",
+        "intro": "Detransiyonun çevrimiçi ve çevrimdışı ortamlarda nasıl raporlandığı, tartışıldığı ve nasıl tepki gördüğü."
       },
       "lawAndRights": {
         "title": "Hukuk ve davalar",

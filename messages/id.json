@@ -2294,9 +2294,17 @@
         "title": "Dibaliknya",
         "intro": "Apa yang sering ditemukan detransitioner di balik disforia mereka: trauma, autisme, seksualitas, seksisme, dan kesehatan mental."
       },
-      "transitioning": {
-        "title": "Bertransisi",
-        "intro": "Transisi sosial, hormon dan operasi, serta bagaimana persetujuan diberikan."
+      "social": {
+        "title": "Transisi sosial",
+        "intro": "Nama baru, kata ganti, binding dan passing, di rumah dan sekolah, serta bagaimana transisi sosial berlanjut ke pengobatan."
+      },
+      "hormones": {
+        "title": "Hormon dan blocker",
+        "intro": "Blocker pubertas dan hormon lintas jenis: efeknya, dampak permanen, dan bagaimana persetujuan diberikan."
+      },
+      "surgery": {
+        "title": "Operasi",
+        "intro": "Setiap operasi transisi, dari mastektomi dan histerektomi hingga vaginoplasti dan feminisasi wajah, serta pandangan detransitioner tentangnya."
       },
       "doubt": {
         "title": "Keraguan",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "Gambaran besar",
         "intro": "Sejarah, bukti, kebijakan, dan skandal di balik pengobatan gender remaja, serta liputan media."
+      },
+      "media": {
+        "title": "Media dan debat publik",
+        "intro": "Bagaimana detransisi dilaporkan, diperdebatkan, dan ditentang, baik daring maupun luring."
       },
       "lawAndRights": {
         "title": "Hukum dan gugatan",

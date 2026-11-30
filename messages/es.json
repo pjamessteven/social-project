@@ -2292,9 +2292,17 @@
         "title": "Debajo de la superficie",
         "intro": "Lo que los detransicionadores suelen encontrar bajo su disforia: trauma, autismo, sexualidad, sexismo y salud mental."
       },
-      "transitioning": {
-        "title": "Transicionar",
-        "intro": "Transición social, hormonas y cirugía, y cómo se otorga el consentimiento para ellas."
+      "social": {
+        "title": "Transición social",
+        "intro": "Nuevos nombres, pronombres, binding y passing, en casa y en la escuela, y cómo la transición social lleva a la medicalización."
+      },
+      "hormones": {
+        "title": "Hormonas y bloqueadores",
+        "intro": "Bloqueadores de la pubertad y hormonas cruzadas: qué hacen, qué efectos son permanentes y cómo se otorga el consentimiento para su uso."
+      },
+      "surgery": {
+        "title": "Cirugía",
+        "intro": "Cada cirugía de transición, desde mastectomía e histerectomía hasta vaginoplastia y feminización facial, y lo que dicen las personas detransicionadas sobre ellas."
       },
       "doubt": {
         "title": "Duda",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "El panorama general",
         "intro": "La historia, evidencia, políticas y escándalos detrás de la medicina de género juvenil, y cómo los medios la cubren."
+      },
+      "media": {
+        "title": "Medios y debate público",
+        "intro": "Cómo se informa sobre la detransición, se debate y se enfrenta, tanto en línea como fuera de ella."
       },
       "lawAndRights": {
         "title": "Leyes y demandas",

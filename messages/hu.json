@@ -2294,9 +2294,17 @@
         "title": "A felszín alatt",
         "intro": "Amit a detranzíciót végzők gyakran találnak a diszfóriájuk mögött: trauma, autizmus, szexualitás, szexizmus és mentális egészség."
       },
-      "transitioning": {
-        "title": "Tranzíció",
-        "intro": "Szociális tranzíció, hormonkezelés és műtétek, valamint a hozzájuk adott beleegyezés módja."
+      "social": {
+        "title": "Szociális átmenet",
+        "intro": "Új nevek, névmások, mellkötözés és nemi megjelenés, otthon és iskolában, valamint hogyan vezet a szociális átmenet a gyógyszeres kezelésekhez."
+      },
+      "hormones": {
+        "title": "Hormonok és blokkolók",
+        "intro": "Puberás blokkolók és keresztnemű hormonok: mit tesznek, mi maradandó, és hogyan történik a hozzájárulás."
+      },
+      "surgery": {
+        "title": "Műtétek",
+        "intro": "Minden átmeneti műtét, a mastektómiától és hiszterektómiától a vaginoplasztikáig és az arcfeminizálásig, valamint mit mondanak róluk a detranszícióban lévők."
       },
       "doubt": {
         "title": "Kétség",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "A nagyobb kép",
         "intro": "A fiatalok nemi orvoslásának története, bizonyítékai, politikája és botrányai, valamint a média szerepe."
+      },
+      "media": {
+        "title": "Média és közéleti vita",
+        "intro": "Hogyan beszámolnak a detranszícióról, vitáznak és tiltakoznak ellene online és offline."
       },
       "lawAndRights": {
         "title": "Jog és perek",

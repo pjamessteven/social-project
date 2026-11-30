@@ -2292,9 +2292,17 @@
         "title": "Darunter",
         "intro": "Was Detransitionierte oft unter ihrer Dysphorie finden: Trauma, Autismus, Sexualität, Sexismus und psychische Gesundheit."
       },
-      "transitioning": {
-        "title": "Transition",
-        "intro": "Soziale Transition, Hormone und Operationen, und wie die Einwilligung dazu gegeben wird."
+      "social": {
+        "title": "Soziale Transition",
+        "intro": "Neue Namen, Pronomen, Binden und Passing, zu Hause und in der Schule, und wie die soziale Transition zu medizinischen Maßnahmen führt."
+      },
+      "hormones": {
+        "title": "Hormone und Blocker",
+        "intro": "Pubertätsblocker und gegengeschlechtliche Hormone: was sie bewirken, was dauerhaft ist und wie die Einwilligung dazu gegeben wird."
+      },
+      "surgery": {
+        "title": "Operationen",
+        "intro": "Jede Transition-Operation, von Mastektomie und Hysterektomie bis zu Vaginoplastik und Feminisierungs-OPs im Gesicht, und was Detransitionierte darüber sagen."
       },
       "doubt": {
         "title": "Zweifel",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Das große Ganze",
         "intro": "Die Geschichte, Evidenz, Politik und Skandale hinter der Jugend-Gendermedizin und wie die Medien darüber berichten."
+      },
+      "media": {
+        "title": "Medien und öffentliche Debatte",
+        "intro": "Wie Detransition berichtet, diskutiert und zurückgewiesen wird, online und offline."
       },
       "lawAndRights": {
         "title": "Recht und Klagen",

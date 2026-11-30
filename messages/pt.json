@@ -2294,9 +2294,17 @@
         "title": "Por trás",
         "intro": "O que destransicionistas frequentemente descobrem sob sua disforia: trauma, autismo, sexualidade, sexismo e saúde mental."
       },
-      "transitioning": {
-        "title": "Transicionando",
-        "intro": "Transição social, hormônios e cirurgia, e como o consentimento para eles é dado."
+      "social": {
+        "title": "Transição social",
+        "intro": "Novos nomes, pronomes, binding e passing, em casa e na escola, e como a transição social leva à medicalização."
+      },
+      "hormones": {
+        "title": "Hormônios e bloqueadores",
+        "intro": "Bloqueadores da puberdade e hormônios cruzados: o que fazem, o que é permanente e como o consentimento é dado."
+      },
+      "surgery": {
+        "title": "Cirurgia",
+        "intro": "Cada cirurgia de transição, desde mastectomia e histerectomia até vaginoplastia e feminização facial, e o que os destransicionados dizem sobre elas."
       },
       "doubt": {
         "title": "Dúvida",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "O panorama geral",
         "intro": "A história, evidências, políticas e escândalos por trás da medicina de gênero juvenil, e como a mídia cobre o tema."
+      },
+      "media": {
+        "title": "Mídia e debate público",
+        "intro": "Como a destransição é noticiada, debatida e contestada, online e offline."
       },
       "lawAndRights": {
         "title": "Lei e processos judiciais",

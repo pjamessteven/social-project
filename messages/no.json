@@ -2294,9 +2294,17 @@
         "title": "Under overflaten",
         "intro": "Hva detransisjonerte ofte finner under sin dysfori: traumer, autisme, seksualitet, sexisme og psykisk helse."
       },
-      "transitioning": {
-        "title": "Transisjon",
-        "intro": "Sosial transisjon, hormoner og kirurgi, og hvordan samtykke til disse gis."
+      "social": {
+        "title": "Sosial overgang",
+        "intro": "Nye navn, pronomen, binding og passing, hjemme og på skolen, og hvordan sosial overgang leder videre til medisin."
+      },
+      "hormones": {
+        "title": "Hormoner og blokkere",
+        "intro": "Pubertetsblokkere og kjønnsbekreftende hormoner: hva de gjør, hva som varer, og hvordan samtykke til dem gis."
+      },
+      "surgery": {
+        "title": "Kirurgi",
+        "intro": "Hver overgangskirurgi, fra mastektomi og hysterektomi til vaginoplastikk og ansiktsfemininisering, og hva detransisjonerte sier om dem."
       },
       "doubt": {
         "title": "Tvil",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "Det større bildet",
         "intro": "Historien, bevisene, politikken og skandalene bak kjønnsmedisin for ungdom, og hvordan media dekker det."
+      },
+      "media": {
+        "title": "Medier og offentlig debatt",
+        "intro": "Hvordan detransisjon rapporteres, diskuteres og møter motstand, både på nett og utenfor."
       },
       "lawAndRights": {
         "title": "Lov og rettssaker",

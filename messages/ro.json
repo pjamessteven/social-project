@@ -2292,9 +2292,17 @@
         "title": "Sub suprafață",
         "intro": "Ce găsesc adesea detranziționatorii sub disforia lor: traumă, autism, sexualitate, sexism și sănătate mintală."
       },
-      "transitioning": {
-        "title": "Tranziția",
-        "intro": "Tranziția socială, hormonii și operațiile, și cum se dă consimțământul pentru acestea."
+      "social": {
+        "title": "Tranziție socială",
+        "intro": "Nume noi, pronume, binding și passing, acasă și la școală, și cum tranziția socială duce spre tratamente medicale."
+      },
+      "hormones": {
+        "title": "Hormoni și blocante",
+        "intro": "Blocante ale pubertății și hormoni de sex opus: ce fac, ce efecte sunt permanente și cum se obține consimțământul pentru ele."
+      },
+      "surgery": {
+        "title": "Intervenții chirurgicale",
+        "intro": "Fiecare intervenție chirurgicală de tranziție, de la mastectomie și histerectomie la vaginoplastie și feminizare facială, și ce spun detranziționatii despre ele."
       },
       "doubt": {
         "title": "Îndoială",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Imaginea de ansamblu",
         "intro": "Istoria, dovezile, politicile și scandalurile din spatele medicinei de gen pentru tineri, și cum o acoperă media."
+      },
+      "media": {
+        "title": "Media și dezbaterea publică",
+        "intro": "Cum este prezentată detranziția, dezbătută și contestată, online și offline."
       },
       "lawAndRights": {
         "title": "Legi și procese",

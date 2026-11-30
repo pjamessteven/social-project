@@ -2294,9 +2294,17 @@
         "title": "Po paviršiumi",
         "intro": "Ką detranzicijos patyrę dažnai aptinka po savo disforija: traumą, autizmą, lytinę orientaciją, seksizmą ir psichinę sveikatą."
       },
-      "transitioning": {
-        "title": "Tranzicija",
-        "intro": "Socialinė tranzicija, hormonai ir operacijos bei kaip teikiamas jų sutikimas."
+      "social": {
+        "title": "Socialinė perėjimo patirtis",
+        "intro": "Nauji vardai, įvardžiai, krūtinės slėpimas ir socialinis pritaikymas namuose bei mokykloje, ir kaip socialinis perėjimas veda prie medicininių sprendimų."
+      },
+      "hormones": {
+        "title": "Hormonai ir blokatoriai",
+        "intro": "Lytinės brandos blokatoriai ir kryžminiai hormonai: jų poveikis, ilgalaikės pasekmės ir sutikimo suteikimo procesas."
+      },
+      "surgery": {
+        "title": "Chirurgija",
+        "intro": "Visos perėjimo operacijos – nuo mastektomijos ir histerektomijos iki vaginoplastikos ir veido feminizavimo, ir ką apie jas sako atsisakę perėjimo asmenys."
       },
       "doubt": {
         "title": "Abejonės",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "Plačiau",
         "intro": "Jaunimo lyties medicinos istorija, įrodymai, politika ir skandalai bei medijų aprėptis."
+      },
+      "media": {
+        "title": "Medija ir visuomenės diskusijos",
+        "intro": "Kaip atsisakymas nuo lyties keitimo aptariamas, ginčijamas ir paneigiamas internete bei už jo ribų."
       },
       "lawAndRights": {
         "title": "Teisė ir bylos",

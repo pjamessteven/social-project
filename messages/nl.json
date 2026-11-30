@@ -2294,9 +2294,17 @@
         "title": "Onderliggend",
         "intro": "Wat detransitioners vaak onder hun dysforie vinden: trauma, autisme, seksualiteit, seksisme en geestelijke gezondheid."
       },
-      "transitioning": {
-        "title": "Transitie",
-        "intro": "Sociale transitie, hormonen en operaties, en hoe toestemming hiervoor wordt gegeven."
+      "social": {
+        "title": "Sociale transitie",
+        "intro": "Nieuwe namen, voornaamwoorden, binden en passeren, thuis en op school, en hoe sociale transitie leidt tot medische stappen."
+      },
+      "hormones": {
+        "title": "Hormonen en blokkers",
+        "intro": "Puberteitsremmers en cross-sekse hormonen: wat ze doen, wat blijvend is en hoe toestemming ervoor wordt gegeven."
+      },
+      "surgery": {
+        "title": "Chirurgie",
+        "intro": "Elke transitieoperatie, van mastectomie en hysterectomie tot vaginoplastie en gezichtsfeminisatie, en wat detransitioners erover zeggen."
       },
       "doubt": {
         "title": "Twijfel",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "Het grotere plaatje",
         "intro": "De geschiedenis, bewijzen, beleid en schandalen achter jeugdgendergeneeskunde, en hoe de media erover berichten."
+      },
+      "media": {
+        "title": "Media en publiek debat",
+        "intro": "Hoe detransitie wordt gerapporteerd, bediscussieerd en tegengewerkt, online en offline."
       },
       "lawAndRights": {
         "title": "Wet en rechtszaken",

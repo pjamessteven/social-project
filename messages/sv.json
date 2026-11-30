@@ -2292,9 +2292,17 @@
         "title": "Under ytan",
         "intro": "Vad detransitionerade ofta hittar under sin dysfori: trauma, autism, sexualitet, sexism och psykisk hälsa."
       },
-      "transitioning": {
-        "title": "Att transitionera",
-        "intro": "Social transition, hormoner och kirurgi, och hur samtycke till dessa ges."
+      "social": {
+        "title": "Social övergång",
+        "intro": "Nya namn, pronomen, bindning och passing, hemma och i skolan, och hur social övergång leder vidare till medicin."
+      },
+      "hormones": {
+        "title": "Hormoner och blockadmedel",
+        "intro": "Pubertetsblockerare och könsöverskridande hormoner: vad de gör, vad som är permanent och hur samtycke ges."
+      },
+      "surgery": {
+        "title": "Kirurgi",
+        "intro": "Varje kirurgisk övergång, från mastektomi och hysterektomi till vaginoplastik och ansiktsfeminiserande ingrepp, och vad av-transitionerade säger om dem."
       },
       "doubt": {
         "title": "Tvivel",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Den större bilden",
         "intro": "Historien, bevisen, policyn och skandaler bakom ungdomars könsmedicin, och hur media rapporterar om det."
+      },
+      "media": {
+        "title": "Media och offentlig debatt",
+        "intro": "Hur av-transition rapporteras, debatteras och möts av motstånd, både online och offline."
       },
       "lawAndRights": {
         "title": "Lag och rättsprocesser",

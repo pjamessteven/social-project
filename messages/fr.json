@@ -2292,9 +2292,17 @@
         "title": "Sous la surface",
         "intro": "Ce que les détransitionneurs découvrent souvent sous leur dysphorie : traumatismes, autisme, sexualité, sexisme et santé mentale."
       },
-      "transitioning": {
-        "title": "Transitionner",
-        "intro": "Transition sociale, hormones et chirurgie, et les conditions du consentement."
+      "social": {
+        "title": "Transition sociale",
+        "intro": "Nouveaux prénoms, pronoms, binder et passing, à la maison et à l'école, et comment la transition sociale mène à la médicalisation."
+      },
+      "hormones": {
+        "title": "Hormones et bloqueurs",
+        "intro": "Bloqueurs de puberté et hormones croisées : leurs effets, ce qui est permanent, et comment le consentement est obtenu."
+      },
+      "surgery": {
+        "title": "Chirurgie",
+        "intro": "Chaque opération de transition, de la mastectomie et l'hystérectomie à la vaginoplastie et la féminisation faciale, et ce qu'en disent les détransitionneurs."
       },
       "doubt": {
         "title": "Doute",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "La situation globale",
         "intro": "Histoire, preuves, politiques et scandales derrière la médecine du genre chez les jeunes, et le traitement médiatique."
+      },
+      "media": {
+        "title": "Médias et débat public",
+        "intro": "Comment la détransition est relatée, débattue et contestée, en ligne et hors ligne."
       },
       "lawAndRights": {
         "title": "Droit et procès",

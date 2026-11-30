@@ -2294,9 +2294,17 @@
         "title": "Sotto la superficie",
         "intro": "Ciò che i detransizionisti spesso scoprono sotto la disforia: traumi, autismo, sessualità, sessismo e salute mentale."
       },
-      "transitioning": {
-        "title": "Transizione",
-        "intro": "Transizione sociale, ormoni e interventi chirurgici, e come viene dato il consenso a questi percorsi."
+      "social": {
+        "title": "Transizione sociale",
+        "intro": "Nuovi nomi, pronomi, binding e passing, a casa e a scuola, e come la transizione sociale porta alla medicalizzazione."
+      },
+      "hormones": {
+        "title": "Ormoni e bloccanti",
+        "intro": "Bloccanti della pubertà e ormoni cross-sex: cosa fanno, cosa è permanente e come viene dato il consenso."
+      },
+      "surgery": {
+        "title": "Chirurgia",
+        "intro": "Ogni intervento di transizione, dalla mastectomia e isterectomia alla vaginoplastica e feminizzazione facciale, e cosa ne dicono i detransitioner."
       },
       "doubt": {
         "title": "Dubbi",
@@ -2321,6 +2329,10 @@
       "biggerPicture": {
         "title": "Il quadro generale",
         "intro": "La storia, le evidenze, le politiche e gli scandali dietro la medicina di genere per giovani, e come i media ne parlano."
+      },
+      "media": {
+        "title": "Media e dibattito pubblico",
+        "intro": "Come viene raccontata, discussa e contrastata la detransizione, online e offline."
       },
       "lawAndRights": {
         "title": "Legge e cause legali",

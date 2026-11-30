@@ -2292,9 +2292,17 @@
         "title": "Ẩn sâu bên dưới",
         "intro": "Những gì người hủy chuyển giới thường tìm thấy dưới chứng rối loạn giới tính: chấn thương, tự kỷ, xu hướng tình dục, phân biệt giới tính và sức khỏe tâm thần."
       },
-      "transitioning": {
-        "title": "Chuyển giới",
-        "intro": "Chuyển đổi xã hội, hormone và phẫu thuật, và cách đồng thuận với chúng được đưa ra."
+      "social": {
+        "title": "Chuyển đổi xã hội",
+        "intro": "Tên mới, đại từ, kỹ thuật che ngực và hòa nhập, ở nhà và trường học, cùng cách chuyển đổi xã hội dẫn đến can thiệp y tế."
+      },
+      "hormones": {
+        "title": "Hormone và chất ức chế",
+        "intro": "Chất ức chế dậy thì và hormone chéo giới: tác dụng, hậu quả lâu dài, và cách thức đồng ý sử dụng chúng."
+      },
+      "surgery": {
+        "title": "Phẫu thuật",
+        "intro": "Các loại phẫu thuật chuyển giới, từ cắt bỏ ngực và tử cung đến tạo hình âm đạo và nữ hóa khuôn mặt, cùng trải nghiệm của người hủy chuyển giới."
       },
       "doubt": {
         "title": "Nghi ngờ",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Bức tranh tổng thể",
         "intro": "Lịch sử, bằng chứng, chính sách và scandal đằng sau y học giới tính trẻ em, và cách truyền thông đưa tin."
+      },
+      "media": {
+        "title": "Truyền thông và tranh luận công khai",
+        "intro": "Cách hủy chuyển giới được đưa tin, tranh cãi và phản đối, cả trực tuyến lẫn ngoài đời."
       },
       "lawAndRights": {
         "title": "Luật pháp và kiện tụng",

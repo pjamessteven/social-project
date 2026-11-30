@@ -2292,9 +2292,17 @@
         "title": "Pod površjem",
         "intro": "Kaj detransicionerji pogosto odkrijejo pod svojo disforijo: travma, avtizem, spolnost, seksizem in duševno zdravje."
       },
-      "transitioning": {
-        "title": "Prehod",
-        "intro": "Socialni prehod, hormoni in operacije ter kako se do njih dá soglasje."
+      "social": {
+        "title": "Socialni prehod",
+        "intro": "Nova imena, zaimki, skrivanje telesa in predstavljanje, doma in v šoli, ter kako socialni prehod vodi k medicinskim ukrepom."
+      },
+      "hormones": {
+        "title": "Hormoni in zaviralci",
+        "intro": "Zaviralci pubertete in hormoni nasprotnega spola: kaj počnejo, kaj je trajno in kako se do njih privoli."
+      },
+      "surgery": {
+        "title": "Operacije",
+        "intro": "Vsaka operacija spremembe spola, od mastektomije in histerektomije do vaginoplastike in feminizacije obraza, ter kaj o njih pravijo detranzicionerji."
       },
       "doubt": {
         "title": "Dvom",
@@ -2319,6 +2327,10 @@
       "biggerPicture": {
         "title": "Širša slika",
         "intro": "Zgodovina, dokazi, politika in škandali mladostniške spolne medicine ter kako jo mediji pokrivajo."
+      },
+      "media": {
+        "title": "Mediji in javna razprava",
+        "intro": "Kako poročajo o detranziciji, se o njej prepirajo in ji nasprotujejo, na spletu in zunaj njega."
       },
       "lawAndRights": {
         "title": "Pravo in tožbe",
