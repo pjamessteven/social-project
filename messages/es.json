@@ -2265,6 +2265,7 @@
     "title": "Explora temas relacionados con la detransición",
     "description": "Artículos en profundidad sobre género, identidad y detransición.",
     "description2": "Cada uno expone lo que muestra la investigación y dónde la evidencia es débil o discutida, con enlaces a fuentes y a las experiencias personales de personas que se identifican como trans y personas que han destransicionado.",
+    "intro": "Artículos detallados sobre género, identidad y destransición: lo que muestra la investigación, dónde la evidencia es débil o controvertida, y las experiencias de personas transidentificadas y destransicionadas.",
     "empty": "Todavía no se ha publicado ningún tema.",
     "searchPlaceholder": "Buscar temas...",
     "resultCount": "{count, plural, one {# resultado} other {# resultados}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# artículo} other {# artículos}}",
     "hubsHeading": "Áreas temáticas",
     "allArticlesHeading": "Todos los temas y artículos",
-    "backToTopics": "Volver a los temas"
+    "backToTopics": "Volver a los temas",
+    "sections": {
+      "start": {
+        "title": "Comienza aquí",
+        "intro": "Qué significa la detransición, con qué frecuencia ocurre y los términos utilizados en la wiki."
+      },
+      "believing": {
+        "title": "Creer",
+        "intro": "Las ideas, historias y espacios en línea que llevan a muchas personas a interpretar su malestar como una cuestión de género."
+      },
+      "underneath": {
+        "title": "Debajo de la superficie",
+        "intro": "Lo que los detransicionadores suelen encontrar bajo su disforia: trauma, autismo, sexualidad, sexismo y salud mental."
+      },
+      "transitioning": {
+        "title": "Transicionar",
+        "intro": "Transición social, hormonas y cirugía, y cómo se otorga el consentimiento para ellas."
+      },
+      "doubt": {
+        "title": "Duda",
+        "intro": "Por qué la gente se detiene: malestar persistente, momentos de revelación y nuevas explicaciones."
+      },
+      "comingBack": {
+        "title": "Volver",
+        "intro": "Suspender hormonas, encontrar atención y detransicionar social y legalmente."
+      },
+      "whatRemains": {
+        "title": "Lo que permanece",
+        "intro": "Cambios que perduran y cómo las personas viven con ellos."
+      },
+      "healing": {
+        "title": "Sanar",
+        "intro": "Duelo, recuperación y superar la disforia, y la ayuda que lo facilita."
+      },
+      "family": {
+        "title": "Familia, parejas y escuelas",
+        "intro": "Padres, parejas, hermanos y profesores, y lo que atraviesan."
+      },
+      "biggerPicture": {
+        "title": "El panorama general",
+        "intro": "La historia, evidencia, políticas y escándalos detrás de la medicina de género juvenil, y cómo los medios la cubren."
+      },
+      "lawAndRights": {
+        "title": "Leyes y demandas",
+        "intro": "Demandas de detransicionadores, consideraciones sobre acciones legales y leyes sobre sexo e identidad de género en el mundo."
+      },
+      "ideas": {
+        "title": "Ideas y debates",
+        "intro": "Creencias sobre identidad de género, feminismo, orientación sexual y los debates más amplios sobre sexo y género."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Sugiere un tema, artículo o mejora",

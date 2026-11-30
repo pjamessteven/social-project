@@ -70,7 +70,7 @@ export function TopicsSearch({ entries, children }: TopicsSearchProps) {
             {t("resultCount", { count: results.length })}
           </p>
           {results.length > 0 ? (
-            <ul className="grid grid-cols-1 items-start gap-x-10 gap-y-6 md:grid-cols-2 xl:grid-cols-3">
+            <ul className="max-w-3xl space-y-3">
               {results.map((entry) => (
                 <li key={entry.href}>
                   <a
@@ -78,16 +78,11 @@ export function TopicsSearch({ entries, children }: TopicsSearchProps) {
                     className="group block"
                     title={entry.summary ?? undefined}
                   >
-                    {entry.trail.length > 0 && (
-                      <span className="text-muted-foreground mb-0.5 block text-xs">
-                        {entry.trail.join(" / ")}
-                      </span>
-                    )}
                     <span className="block text-base leading-snug font-semibold decoration-1 underline-offset-4 group-hover:underline">
                       {entry.title}
                     </span>
                     {entry.summary && (
-                      <p className="text-muted-foreground mt-0.5 line-clamp-2 text-sm leading-relaxed">
+                      <p className="text-muted-foreground mt-0.5 text-sm leading-relaxed">
                         {entry.summary}
                       </p>
                     )}

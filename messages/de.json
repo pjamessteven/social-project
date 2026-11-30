@@ -2265,6 +2265,7 @@
     "title": "Themen rund um Detransition entdecken",
     "description": "Ausführliche Artikel zu Geschlecht, Identität und Detransition.",
     "description2": "Jeder Artikel zeigt, was die Forschung belegt und wo die Evidenz schwach oder umstritten ist – mit Links zu Quellen und zu persönlichen Erfahrungen von trans-identifizierten Menschen und Detransitionierenden.",
+    "intro": "Ausführliche Artikel zu Geschlecht, Identität und Detransition: Was die Forschung zeigt, wo die Evidenz schwach oder umstritten ist, und die Erfahrungen von trans-identifizierten Menschen und Detransitionierenden.",
     "empty": "Es wurden noch keine Themen veröffentlicht.",
     "searchPlaceholder": "Themen durchsuchen...",
     "resultCount": "{count, plural, one {# Ergebnis} other {# Ergebnisse}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# Artikel} other {# Artikel}}",
     "hubsHeading": "Themenbereiche",
     "allArticlesHeading": "Alle Themen und Artikel",
-    "backToTopics": "Zurück zu den Themen"
+    "backToTopics": "Zurück zu den Themen",
+    "sections": {
+      "start": {
+        "title": "Erste Schritte",
+        "intro": "Was Detransition bedeutet, wie häufig sie vorkommt und die im Wiki verwendeten Begriffe."
+      },
+      "believing": {
+        "title": "Glauben",
+        "intro": "Die Ideen, Geschichten und Online-Räume, die viele dazu bringen, ihr Leid als Geschlechterthema zu verstehen."
+      },
+      "underneath": {
+        "title": "Darunter",
+        "intro": "Was Detransitionierte oft unter ihrer Dysphorie finden: Trauma, Autismus, Sexualität, Sexismus und psychische Gesundheit."
+      },
+      "transitioning": {
+        "title": "Transition",
+        "intro": "Soziale Transition, Hormone und Operationen, und wie die Einwilligung dazu gegeben wird."
+      },
+      "doubt": {
+        "title": "Zweifel",
+        "intro": "Warum Menschen aufhören: anhaltendes Leid, Momente der Erkenntnis und neue Erklärungen."
+      },
+      "comingBack": {
+        "title": "Rückkehr",
+        "intro": "Hormone absetzen, Unterstützung finden und soziale sowie rechtliche Detransition."
+      },
+      "whatRemains": {
+        "title": "Was bleibt",
+        "intro": "Bleibende Veränderungen und wie Menschen damit leben."
+      },
+      "healing": {
+        "title": "Heilung",
+        "intro": "Trauer, Genesung und das Überwinden von Dysphorie, sowie Hilfe, die es erleichtert."
+      },
+      "family": {
+        "title": "Familie, Partner und Schulen",
+        "intro": "Eltern, Partner, Geschwister und Lehrer, und was sie durchmachen."
+      },
+      "biggerPicture": {
+        "title": "Das große Ganze",
+        "intro": "Die Geschichte, Evidenz, Politik und Skandale hinter der Jugend-Gendermedizin und wie die Medien darüber berichten."
+      },
+      "lawAndRights": {
+        "title": "Recht und Klagen",
+        "intro": "Klagen von Detransitionierten, Überlegungen zu rechtlichen Schritten und Gesetze zu Geschlecht und Geschlechtsidentität weltweit."
+      },
+      "ideas": {
+        "title": "Ideen und Debatten",
+        "intro": "Geschlechtsidentitäts-Glauben, Feminismus, sexuelle Orientierung und die breiteren Debatten über Geschlecht und Gender."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Thema, Artikel oder Verbesserung vorschlagen",

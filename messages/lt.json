@@ -2267,6 +2267,7 @@
     "title": "Naršykite su detranzicija susijusias temas",
     "description": "Išsamūs straipsniai apie lytį, tapatybę ir detranziciją.",
     "description2": "Kiekviename straipsnyje aptariama, ką rodo tyrimai ir kur įrodymai silpni ar ginčytini, pateikiant nuorodas į šaltinius ir į save trans tapatinančių žmonių bei detranzicionuotojų asmenines patirtis.",
+    "intro": "Išsamūs straipsniai apie lytį, tapatybę ir detranziciją: ką rodo tyrimai, kur įrodymai yra silpni ar ginčytini, bei translyčių ir detranziciją atlikusių žmonių patirtys.",
     "empty": "Kol kas nepaskelbta jokių temų.",
     "searchPlaceholder": "Ieškoti temų...",
     "resultCount": "{count, plural, one {# rezultatas} few {# rezultatai} many {# rezultato} other {# rezultatų}}",
@@ -2279,7 +2280,57 @@
     "articleCount": "{count, plural, one {# straipsnis} few {# straipsniai} other {# straipsnių}}",
     "hubsHeading": "Temų centrai",
     "allArticlesHeading": "Visos temos ir straipsniai",
-    "backToTopics": "Atgal į temas"
+    "backToTopics": "Atgal į temas",
+    "sections": {
+      "start": {
+        "title": "Pradžia čia",
+        "intro": "Ką reiškia detranzicija, kaip dažnai ji pasitaiko ir viki naudojami terminai."
+      },
+      "believing": {
+        "title": "Tikėjimas",
+        "intro": "Idėjos, istorijos ir internetinės erdvės, dėl kurių daugelis žmonių savo kančią supranta kaip lyties problemą."
+      },
+      "underneath": {
+        "title": "Po paviršiumi",
+        "intro": "Ką detranzicijos patyrę dažnai aptinka po savo disforija: traumą, autizmą, lytinę orientaciją, seksizmą ir psichinę sveikatą."
+      },
+      "transitioning": {
+        "title": "Tranzicija",
+        "intro": "Socialinė tranzicija, hormonai ir operacijos bei kaip teikiamas jų sutikimas."
+      },
+      "doubt": {
+        "title": "Abejonės",
+        "intro": "Kodėl žmonės sustoja: besitęsianti kančia, suvokimo akimirkos ir nauji paaiškinimai."
+      },
+      "comingBack": {
+        "title": "Grįžimas",
+        "intro": "Hormonų vartojimo nutraukimas, pagalbos paieška bei socialinė ir teisinė detranzicija."
+      },
+      "whatRemains": {
+        "title": "Kas lieka",
+        "intro": "Išlikę pokyčiai ir kaip žmonės su jais gyvena."
+      },
+      "healing": {
+        "title": "Gijimas",
+        "intro": "Sielvartas, atsistatymas ir disforijos įveikimas bei pagalba, kuri palengvina."
+      },
+      "family": {
+        "title": "Šeima, partneriai ir mokyklos",
+        "intro": "Tėvai, partneriai, broliai/seserys ir mokytojai bei jų patirtis."
+      },
+      "biggerPicture": {
+        "title": "Plačiau",
+        "intro": "Jaunimo lyties medicinos istorija, įrodymai, politika ir skandalai bei medijų aprėptis."
+      },
+      "lawAndRights": {
+        "title": "Teisė ir bylos",
+        "intro": "Detranzicijos patyrusiųjų bylos, teisinių veiksmų svarstymas bei lyties ir lytinio tapatumo teisė visame pasaulyje."
+      },
+      "ideas": {
+        "title": "Idėjos ir diskusijos",
+        "intro": "Lytinio tapatumo įsitikinimai, feminizmas, lytinė orientacija ir platesnės diskusijos apie lytį ir lyčių skirtumus."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Pasiūlykite temą, straipsnį ar patobulinimą",

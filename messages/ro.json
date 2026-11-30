@@ -2265,6 +2265,7 @@
     "title": "Explorează subiecte legate de detranziție",
     "description": "Articole aprofundate despre gen, identitate și detranziție.",
     "description2": "Fiecare articol prezintă ce arată cercetarea și unde dovezile sunt slabe sau contestate, cu linkuri către surse și către experiențele personale ale persoanelor care se identifică drept trans și ale celor care au detranziționat.",
+    "intro": "Articole aprofundate despre gen, identitate și detranziție: ce arată cercetările, unde sunt dovezi slabe sau contestate, și experiențele persoanelor trans-identificate și ale celor care au detranziționat.",
     "empty": "Nu a fost publicat încă niciun subiect.",
     "searchPlaceholder": "Caută subiecte...",
     "resultCount": "{count, plural, one {# rezultat} few {# rezultate} other {# de rezultate}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# articol} few {# articole} other {# de articole}}",
     "hubsHeading": "Zone tematice",
     "allArticlesHeading": "Toate temele și articolele",
-    "backToTopics": "Înapoi la subiecte"
+    "backToTopics": "Înapoi la subiecte",
+    "sections": {
+      "start": {
+        "title": "Începe aici",
+        "intro": "Ce înseamnă detranziția, cât de des se întâmplă și termenii folosiți pe wiki."
+      },
+      "believing": {
+        "title": "A crede",
+        "intro": "Ideile, poveștile și spațiile online care îi fac pe mulți să-și înțeleagă suferința ca fiind legată de gen."
+      },
+      "underneath": {
+        "title": "Sub suprafață",
+        "intro": "Ce găsesc adesea detranziționatorii sub disforia lor: traumă, autism, sexualitate, sexism și sănătate mintală."
+      },
+      "transitioning": {
+        "title": "Tranziția",
+        "intro": "Tranziția socială, hormonii și operațiile, și cum se dă consimțământul pentru acestea."
+      },
+      "doubt": {
+        "title": "Îndoială",
+        "intro": "De ce oamenii se opresc: suferința care a persistat, momentele de revelație și noile explicații."
+      },
+      "comingBack": {
+        "title": "Revenirea",
+        "intro": "Oprirea hormonilor, găsirea îngrijirii și detranziția socială și legală."
+      },
+      "whatRemains": {
+        "title": "Ce rămâne",
+        "intro": "Schimbările care persistă și cum trăiesc oamenii cu ele."
+      },
+      "healing": {
+        "title": "Vindecare",
+        "intro": "Durerea, recuperarea și depășirea disforiei, și ajutorul care o facilitează."
+      },
+      "family": {
+        "title": "Familie, parteneri și școli",
+        "intro": "Părinții, partenerii, frații și profesorii, și prin ce trec ei."
+      },
+      "biggerPicture": {
+        "title": "Imaginea de ansamblu",
+        "intro": "Istoria, dovezile, politicile și scandalurile din spatele medicinei de gen pentru tineri, și cum o acoperă media."
+      },
+      "lawAndRights": {
+        "title": "Legi și procese",
+        "intro": "Procesele detranziționatorilor, gândirea despre acțiuni legale și legile privind sexul și identitatea de gen din întreaga lume."
+      },
+      "ideas": {
+        "title": "Idei și dezbateri",
+        "intro": "Credințele despre identitatea de gen, feminismul, orientarea sexuală și argumentele mai largi despre sex și gen."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Sugerează un subiect, un articol sau o îmbunătățire",

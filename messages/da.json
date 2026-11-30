@@ -2265,6 +2265,7 @@
     "title": "Udforsk emner relateret til detransition",
     "description": "Dybdegående artikler om køn, identitet og detransition.",
     "description2": "Hver artikel gennemgår, hvad forskningen viser, og hvor evidensen er svag eller omstridt, med links til kilder og til personlige erfaringer fra transidentificerede personer og detransitionerede.",
+    "intro": "Dybtgående artikler om køn, identitet og detransition: hvad forskningen viser, hvor beviserne er svage eller omstridte, og oplevelserne hos transidentificerede personer og detransitionerede.",
     "empty": "Der er endnu ikke udgivet nogen emner.",
     "searchPlaceholder": "Søg i emner...",
     "resultCount": "{count, plural, one {# resultat} other {# resultater}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# artikel} other {# artikler}}",
     "hubsHeading": "Emneoversigter",
     "allArticlesHeading": "Alle emner og artikler",
-    "backToTopics": "Tilbage til emner"
+    "backToTopics": "Tilbage til emner",
+    "sections": {
+      "start": {
+        "title": "Start her",
+        "intro": "Hvad detransition betyder, hvor ofte det sker, og de termer der bruges på wikien."
+      },
+      "believing": {
+        "title": "At tro",
+        "intro": "De idéer, historier og online rum, der får mange til at forstå deres lidelse som kønsrelateret."
+      },
+      "underneath": {
+        "title": "Under overfladen",
+        "intro": "Hvad detransitionerede ofte finder under deres dysfori: trauma, autisme, seksualitet, sexisme og mental sundhed."
+      },
+      "transitioning": {
+        "title": "Transition",
+        "intro": "Social transition, hormoner og kirurgi, og hvordan samtykke til dem gives."
+      },
+      "doubt": {
+        "title": "Tvivl",
+        "intro": "Hvorfor folk stopper: vedvarende lidelse, øjeblikke af indsigt og nye forklaringer."
+      },
+      "comingBack": {
+        "title": "Tilbagevenden",
+        "intro": "At stoppe hormoner, finde pleje og detransitionere socialt og juridisk."
+      },
+      "whatRemains": {
+        "title": "Hvad der bliver",
+        "intro": "Varige forandringer, og hvordan folk lever med dem."
+      },
+      "healing": {
+        "title": "Healing",
+        "intro": "Sorg, bedring og at komme videre fra dysfori, og den hjælp der gør det lettere."
+      },
+      "family": {
+        "title": "Familie, partnere og skoler",
+        "intro": "Forældre, partnere, søskende og lærere, og hvad de gennemgår."
+      },
+      "biggerPicture": {
+        "title": "Det større billede",
+        "intro": "Historien, evidensen, politikken og skandalerne bag ungdoms kønsmedicin, og hvordan medierne dækker det."
+      },
+      "lawAndRights": {
+        "title": "Lov og retssager",
+        "intro": "Detransitioneredes retssager, tanker om retslige skridt, og lov om køn og kønsidentitet verden over."
+      },
+      "ideas": {
+        "title": "Ideer og debatter",
+        "intro": "Tro på kønsidentitet, feminisme, seksuel orientering og de bredere argumenter om køn og seksualitet."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Foreslå et emne, en artikel eller en forbedring",

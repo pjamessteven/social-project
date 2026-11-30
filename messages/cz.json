@@ -2265,6 +2265,7 @@
     "title": "Prozkoumejte témata související s detranzicí",
     "description": "Podrobné články o genderu, identitě a detranzici.",
     "description2": "Každý článek shrnuje, co ukazuje výzkum a kde jsou důkazy slabé nebo sporné, s odkazy na zdroje a na osobní zkušenosti lidí s trans identitou a detranzitorů.",
+    "intro": "Podrobné články o genderu, identitě a detranzici: co ukazuje výzkum, kde jsou důkazy slabé nebo sporné, a zkušenosti transidentifikovaných lidí a detranzicientů.",
     "empty": "Zatím nebyla zveřejněna žádná témata.",
     "searchPlaceholder": "Hledat témata...",
     "resultCount": "{count, plural, one {# výsledek} few {# výsledky} many {# výsledku} other {# výsledků}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# článek} few {# články} other {# článků}}",
     "hubsHeading": "Tematické rozcestníky",
     "allArticlesHeading": "Všechna témata a články",
-    "backToTopics": "Zpět na témata"
+    "backToTopics": "Zpět na témata",
+    "sections": {
+      "start": {
+        "title": "Začněte zde",
+        "intro": "Co znamená detranzice, jak často k ní dochází a jaké termíny se na wiki používají."
+      },
+      "believing": {
+        "title": "Víra",
+        "intro": "Myšlenky, příběhy a online prostory, které vedou mnoho lidí k chápání své tísně jako genderové."
+      },
+      "underneath": {
+        "title": "Pod povrchem",
+        "intro": "Co detranzienti často nacházejí pod svou dysforií: trauma, autismus, sexualita, sexismus a duševní zdraví."
+      },
+      "transitioning": {
+        "title": "Tranzice",
+        "intro": "Sociální tranzice, hormony a operace a jak k nim dáváme souhlas."
+      },
+      "doubt": {
+        "title": "Pochybnosti",
+        "intro": "Proč lidé přestávají: přetrvávající tíseň, okamžiky uvědomění a nová vysvětlení."
+      },
+      "comingBack": {
+        "title": "Návrat",
+        "intro": "Ukončení hormonální léčby, hledání péče a sociální a právní detranzice."
+      },
+      "whatRemains": {
+        "title": "Co zůstává",
+        "intro": "Trvalé změny a jak s nimi lidé žijí."
+      },
+      "healing": {
+        "title": "Uzdravování",
+        "intro": "Smutek, zotavení a překonání dysforie a pomoc, která to usnadňuje."
+      },
+      "family": {
+        "title": "Rodina, partneři a školy",
+        "intro": "Rodiče, partneři, sourozenci a učitelé a co prožívají."
+      },
+      "biggerPicture": {
+        "title": "Širší souvislosti",
+        "intro": "Historie, důkazy, politika a skandály za genderovou medicínou mládeže a jak ji média pokrývají."
+      },
+      "lawAndRights": {
+        "title": "Právo a žaloby",
+        "intro": "Žaloby detranzientů, uvažování o právních krocích a zákony o pohlaví a genderové identitě po celém světě."
+      },
+      "ideas": {
+        "title": "Myšlenky a debaty",
+        "intro": "Přesvědčení o genderové identitě, feminismus, sexuální orientace a širší debaty o pohlaví a genderu."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Navrhněte téma, článek nebo vylepšení",

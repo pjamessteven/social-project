@@ -2267,6 +2267,7 @@
     "title": "Explore tópicos relacionados com a destransição",
     "description": "Artigos aprofundados sobre género, identidade e destransição.",
     "description2": "Cada um apresenta o que a investigação mostra e onde as evidências são fracas ou contestadas, com ligações para fontes e para as experiências pessoais de pessoas que se identificam como trans e de pessoas que destransicionaram.",
+    "intro": "Artigos aprofundados sobre gênero, identidade e destransição: o que a pesquisa mostra, onde as evidências são fracas ou contestadas, e as experiências de pessoas transidentificadas e destransicionadas.",
     "empty": "Ainda não foram publicados tópicos.",
     "searchPlaceholder": "Pesquisar tópicos...",
     "resultCount": "{count, plural, one {# resultado} other {# resultados}}",
@@ -2279,7 +2280,57 @@
     "articleCount": "{count, plural, one {# artigo} other {# artigos}}",
     "hubsHeading": "Áreas temáticas",
     "allArticlesHeading": "Todos os temas e artigos",
-    "backToTopics": "Voltar aos temas"
+    "backToTopics": "Voltar aos temas",
+    "sections": {
+      "start": {
+        "title": "Comece aqui",
+        "intro": "O que significa destransição, com que frequência acontece e os termos usados na wiki."
+      },
+      "believing": {
+        "title": "Acreditar",
+        "intro": "As ideias, histórias e espaços online que levam muitas pessoas a interpretar seu sofrimento como questão de gênero."
+      },
+      "underneath": {
+        "title": "Por trás",
+        "intro": "O que destransicionistas frequentemente descobrem sob sua disforia: trauma, autismo, sexualidade, sexismo e saúde mental."
+      },
+      "transitioning": {
+        "title": "Transicionando",
+        "intro": "Transição social, hormônios e cirurgia, e como o consentimento para eles é dado."
+      },
+      "doubt": {
+        "title": "Dúvida",
+        "intro": "Por que as pessoas param: sofrimento persistente, momentos de percepção e novas explicações."
+      },
+      "comingBack": {
+        "title": "Voltando",
+        "intro": "Parar os hormônios, encontrar cuidados e destransicionar social e legalmente."
+      },
+      "whatRemains": {
+        "title": "O que permanece",
+        "intro": "Mudanças duradouras e como as pessoas vivem com elas."
+      },
+      "healing": {
+        "title": "Cura",
+        "intro": "Luto, recuperação e superação da disforia, e a ajuda que facilita o processo."
+      },
+      "family": {
+        "title": "Família, parceiros e escolas",
+        "intro": "Pais, parceiros, irmãos e professores, e o que eles enfrentam."
+      },
+      "biggerPicture": {
+        "title": "O panorama geral",
+        "intro": "A história, evidências, políticas e escândalos por trás da medicina de gênero juvenil, e como a mídia cobre o tema."
+      },
+      "lawAndRights": {
+        "title": "Lei e processos judiciais",
+        "intro": "Processos de destransicionistas, considerações sobre ação legal e leis sobre sexo e identidade de gênero ao redor do mundo."
+      },
+      "ideas": {
+        "title": "Ideias e debates",
+        "intro": "Crenças sobre identidade de gênero, feminismo, orientação sexual e os debates mais amplos sobre sexo e gênero."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Sugira um tema, artigo ou melhoria",

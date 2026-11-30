@@ -2265,6 +2265,7 @@
     "title": "Utforska ämnen kring detransition",
     "description": "Fördjupande artiklar om kön, identitet och detransition.",
     "description2": "Varje artikel redogör för vad forskningen visar och var evidensen är svag eller omstridd, med länkar till källor och till personliga erfarenheter från transidentifierade personer och detransitionerade.",
+    "intro": "Djupgående artiklar om kön, identitet och detransitionering: vad forskningen visar, var bevisen är svaga eller omtvistade, och erfarenheter från transidentifierade personer och detransitionerade.",
     "empty": "Inga ämnen har publicerats ännu.",
     "searchPlaceholder": "Sök ämnen...",
     "resultCount": "{count, plural, one {# resultat} other {# resultat}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# artikel} other {# artiklar}}",
     "hubsHeading": "Ämnesöversikter",
     "allArticlesHeading": "Alla ämnen och artiklar",
-    "backToTopics": "Tillbaka till ämnen"
+    "backToTopics": "Tillbaka till ämnen",
+    "sections": {
+      "start": {
+        "title": "Kom igång här",
+        "intro": "Vad detransition innebär, hur ofta det händer och de termer som används på wikin."
+      },
+      "believing": {
+        "title": "Att tro",
+        "intro": "De idéer, berättelser och onlineforum som får många att förstå sin ångest som en könsfråga."
+      },
+      "underneath": {
+        "title": "Under ytan",
+        "intro": "Vad detransitionerade ofta hittar under sin dysfori: trauma, autism, sexualitet, sexism och psykisk hälsa."
+      },
+      "transitioning": {
+        "title": "Att transitionera",
+        "intro": "Social transition, hormoner och kirurgi, och hur samtycke till dessa ges."
+      },
+      "doubt": {
+        "title": "Tvivel",
+        "intro": "Varför folk slutar: kvarstående ångest, ögonblick av insikt och nya förklaringar."
+      },
+      "comingBack": {
+        "title": "Att komma tillbaka",
+        "intro": "Att sluta med hormoner, hitta vård och detransitionera socialt och juridiskt."
+      },
+      "whatRemains": {
+        "title": "Vad som finns kvar",
+        "intro": "Varaktiga förändringar och hur människor lever med dem."
+      },
+      "healing": {
+        "title": "Att läka",
+        "intro": "Sorg, återhämtning och att komma förbi dysfori, samt den hjälp som underlättar."
+      },
+      "family": {
+        "title": "Familj, partners och skolor",
+        "intro": "Föräldrar, partners, syskon och lärare, och vad de går igenom."
+      },
+      "biggerPicture": {
+        "title": "Den större bilden",
+        "intro": "Historien, bevisen, policyn och skandaler bakom ungdomars könsmedicin, och hur media rapporterar om det."
+      },
+      "lawAndRights": {
+        "title": "Lag och rättsprocesser",
+        "intro": "Detransitionerades stämningar, att fundera på rättsliga åtgärder och lagar om kön och könsidentitet världen över."
+      },
+      "ideas": {
+        "title": "Ideer och debatter",
+        "intro": "Könsidentitetsövertygelser, feminism, sexuell läggning och de bredare argumenten om kön och genus."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Föreslå ett ämne, en artikel eller en förbättring",

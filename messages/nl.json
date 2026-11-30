@@ -2267,6 +2267,7 @@
     "title": "Verken onderwerpen rond detransitie",
     "description": "Diepgaande artikelen over gender, identiteit en detransitie.",
     "description2": "Elk artikel zet uiteen wat het onderzoek laat zien en waar het bewijs zwak of omstreden is, met links naar bronnen en naar de persoonlijke ervaringen van mensen met een transidentiteit en detransitioners.",
+    "intro": "Diepgaande artikelen over gender, identiteit en detransitie: wat het onderzoek aantoont, waar het bewijs zwak of betwist is, en de ervaringen van transgeïdentificeerde personen en detransitioners.",
     "empty": "Er zijn nog geen onderwerpen gepubliceerd.",
     "searchPlaceholder": "Onderwerpen zoeken...",
     "resultCount": "{count, plural, one {# resultaat} other {# resultaten}}",
@@ -2279,7 +2280,57 @@
     "articleCount": "{count, plural, one {# artikel} other {# artikelen}}",
     "hubsHeading": "Themaoverzichten",
     "allArticlesHeading": "Alle onderwerpen en artikelen",
-    "backToTopics": "Terug naar onderwerpen"
+    "backToTopics": "Terug naar onderwerpen",
+    "sections": {
+      "start": {
+        "title": "Start hier",
+        "intro": "Wat detransitie betekent, hoe vaak het voorkomt en de termen die in de wiki worden gebruikt."
+      },
+      "believing": {
+        "title": "Geloven",
+        "intro": "De ideeën, verhalen en online ruimtes die ertoe leiden dat veel mensen hun leed als gender zien."
+      },
+      "underneath": {
+        "title": "Onderliggend",
+        "intro": "Wat detransitioners vaak onder hun dysforie vinden: trauma, autisme, seksualiteit, seksisme en geestelijke gezondheid."
+      },
+      "transitioning": {
+        "title": "Transitie",
+        "intro": "Sociale transitie, hormonen en operaties, en hoe toestemming hiervoor wordt gegeven."
+      },
+      "doubt": {
+        "title": "Twijfel",
+        "intro": "Waarom mensen stoppen: aanhoudend leed, momenten van realisatie en nieuwe verklaringen."
+      },
+      "comingBack": {
+        "title": "Terugkomen",
+        "intro": "Stoppen met hormonen, zorg vinden en sociale en juridische detransitie."
+      },
+      "whatRemains": {
+        "title": "Wat blijft",
+        "intro": "Blijvende veranderingen en hoe mensen ermee leven."
+      },
+      "healing": {
+        "title": "Genezing",
+        "intro": "Rouw, herstel en voorbij de dysforie komen, en de hulp die het vergemakkelijkt."
+      },
+      "family": {
+        "title": "Gezin, partners en scholen",
+        "intro": "Ouders, partners, broers en zussen en leraren, en wat zij meemaken."
+      },
+      "biggerPicture": {
+        "title": "Het grotere plaatje",
+        "intro": "De geschiedenis, bewijzen, beleid en schandalen achter jeugdgendergeneeskunde, en hoe de media erover berichten."
+      },
+      "lawAndRights": {
+        "title": "Wet en rechtszaken",
+        "intro": "Rechtszaken van detransitioners, nadenken over juridische stappen, en wetten over sekse en genderidentiteit wereldwijd."
+      },
+      "ideas": {
+        "title": "Ideeën en debatten",
+        "intro": "Genderidentiteitsopvattingen, feminisme, seksuele geaardheid en de bredere discussies over sekse en gender."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Stel een onderwerp, artikel of verbetering voor",

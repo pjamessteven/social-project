@@ -2267,6 +2267,7 @@
     "title": "Jelajahi Topik Seputar Detransisi",
     "description": "Artikel mendalam tentang gender, identitas, dan detransisi.",
     "description2": "Setiap artikel memaparkan apa yang ditunjukkan penelitian dan di mana buktinya lemah atau diperdebatkan, dengan tautan ke sumber serta pengalaman pribadi orang yang beridentitas trans dan para pelaku detransisi.",
+    "intro": "Artikel mendalam tentang gender, identitas, dan detransisi: apa yang ditunjukkan penelitian, di mana bukti masih lemah atau diperdebatkan, serta pengalaman orang yang mengidentifikasi sebagai transgender dan detransitioner.",
     "empty": "Belum ada topik yang diterbitkan.",
     "searchPlaceholder": "Cari topik...",
     "resultCount": "{count, plural, other {# hasil}}",
@@ -2279,7 +2280,57 @@
     "articleCount": "{count, plural, other {# artikel}}",
     "hubsHeading": "Pusat topik",
     "allArticlesHeading": "Semua topik dan artikel",
-    "backToTopics": "Kembali ke topik"
+    "backToTopics": "Kembali ke topik",
+    "sections": {
+      "start": {
+        "title": "Mulai di sini",
+        "intro": "Apa arti detransisi, seberapa sering terjadi, dan istilah-istilah yang digunakan di wiki."
+      },
+      "believing": {
+        "title": "Memercayai",
+        "intro": "Ide, cerita, dan ruang online yang membuat banyak orang memahami penderitaan mereka sebagai masalah gender."
+      },
+      "underneath": {
+        "title": "Dibaliknya",
+        "intro": "Apa yang sering ditemukan detransitioner di balik disforia mereka: trauma, autisme, seksualitas, seksisme, dan kesehatan mental."
+      },
+      "transitioning": {
+        "title": "Bertransisi",
+        "intro": "Transisi sosial, hormon dan operasi, serta bagaimana persetujuan diberikan."
+      },
+      "doubt": {
+        "title": "Keraguan",
+        "intro": "Mengapa orang berhenti: penderitaan yang bertahan, momen kesadaran, dan penjelasan baru."
+      },
+      "comingBack": {
+        "title": "Kembali",
+        "intro": "Menghentikan hormon, mencari perawatan, dan detransisi secara sosial dan hukum."
+      },
+      "whatRemains": {
+        "title": "Yang tersisa",
+        "intro": "Perubahan yang bertahan, dan bagaimana orang hidup dengannya."
+      },
+      "healing": {
+        "title": "Penyembuhan",
+        "intro": "Kesedihan, pemulihan, dan melampaui disforia, serta bantuan yang mempermudah."
+      },
+      "family": {
+        "title": "Keluarga, pasangan, dan sekolah",
+        "intro": "Orang tua, pasangan, saudara, dan guru, serta apa yang mereka alami."
+      },
+      "biggerPicture": {
+        "title": "Gambaran besar",
+        "intro": "Sejarah, bukti, kebijakan, dan skandal di balik pengobatan gender remaja, serta liputan media."
+      },
+      "lawAndRights": {
+        "title": "Hukum dan gugatan",
+        "intro": "Gugatan detransitioner, pertimbangan tindakan hukum, serta hukum seks dan identitas gender di seluruh dunia."
+      },
+      "ideas": {
+        "title": "Ide dan debat",
+        "intro": "Keyakinan identitas gender, feminisme, orientasi seksual, dan argumen luas tentang seks dan gender."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Usulkan Topik, Artikel, atau Perbaikan",

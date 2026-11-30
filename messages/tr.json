@@ -2265,6 +2265,7 @@
     "title": "Detransizyonla İlgili Konuları Keşfedin",
     "description": "Cinsiyet, kimlik ve detransizyon üzerine kapsamlı yazılar.",
     "description2": "Her biri, araştırmaların ne gösterdiğini ve kanıtların nerede zayıf ya da tartışmalı olduğunu ortaya koyar; kaynaklara ve kendini trans olarak tanımlayan kişiler ile detransitioner'ların kişisel deneyimlerine bağlantılar içerir.",
+    "intro": "Cinsiyet, kimlik ve detransisyon hakkında derinlemesine makaleler: araştırmaların gösterdikleri, kanıtların zayıf veya tartışmalı olduğu noktalar, trans kimlikli bireylerin ve detransisyon yapanların deneyimleri.",
     "empty": "Henüz yayımlanmış konu yok.",
     "searchPlaceholder": "Konularda ara...",
     "resultCount": "{count, plural, one {# sonuç} other {# sonuç}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, other {# yazı}}",
     "hubsHeading": "Konu merkezleri",
     "allArticlesHeading": "Tüm konular ve makaleler",
-    "backToTopics": "Konulara geri dön"
+    "backToTopics": "Konulara geri dön",
+    "sections": {
+      "start": {
+        "title": "Buradan başlayın",
+        "intro": "Detransition ne demek, ne sıklıkla olur ve wiki boyunca kullanılan terimler."
+      },
+      "believing": {
+        "title": "İnanmak",
+        "intro": "İnsanların sıkıntılarını cinsiyet olarak anlamasına yol açan fikirler, hikayeler ve çevrimiçi alanlar."
+      },
+      "underneath": {
+        "title": "Altında yatan",
+        "intro": "Detransition yapanların disforilerinin altında sık buldukları: travma, otizm, cinsellik, cinsiyetçilik ve ruh sağlığı."
+      },
+      "transitioning": {
+        "title": "Transition yapmak",
+        "intro": "Sosyal transition, hormonlar ve ameliyatlar ile bunlara nasıl rıza gösterildiği."
+      },
+      "doubt": {
+        "title": "Şüphe",
+        "intro": "İnsanların durma nedenleri: devam eden sıkıntı, farkına varma anları ve yeni açıklamalar."
+      },
+      "comingBack": {
+        "title": "Geri dönüş",
+        "intro": "Hormonları bırakmak, bakım bulmak ve sosyal/yasal detransition."
+      },
+      "whatRemains": {
+        "title": "Kalanlar",
+        "intro": "Kalıcı değişiklikler ve insanların bunlarla nasıl yaşadığı."
+      },
+      "healing": {
+        "title": "İyileşme",
+        "intro": "Yas, iyileşme, disforiyi aşmak ve bunu kolaylaştıran yardımlar."
+      },
+      "family": {
+        "title": "Aile, partnerler ve okullar",
+        "intro": "Ebeveynler, partnerler, kardeşler ve öğretmenler ile onların yaşadıkları."
+      },
+      "biggerPicture": {
+        "title": "Büyük resim",
+        "intro": "Gençlik cinsiyet tıbbının arkasındaki tarih, kanıtlar, politikalar ve skandallar ile medyanın bunu nasıl ele aldığı."
+      },
+      "lawAndRights": {
+        "title": "Hukuk ve davalar",
+        "intro": "Detransition yapanların davaları, yasal işlem düşünmek ve dünyada cinsiyet ve cinsiyet kimliği hukuku."
+      },
+      "ideas": {
+        "title": "Fikirler ve tartışmalar",
+        "intro": "Cinsiyet kimliği inançları, feminizm, cinsel yönelim ve cinsiyet hakkındaki daha geniş tartışmalar."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Konu, makale veya iyileştirme önerin",

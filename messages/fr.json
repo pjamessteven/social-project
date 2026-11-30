@@ -2265,6 +2265,7 @@
     "title": "Explorez les sujets liés à la détransition",
     "description": "Des articles approfondis sur le genre, l'identité et la détransition.",
     "description2": "Chacun présente ce que montre la recherche et là où les données sont fragiles ou contestées, avec des liens vers les sources et vers le vécu de personnes s'identifiant comme trans et de détransitionneurs.",
+    "intro": "Articles approfondis sur le genre, l'identité et la détransition : ce que révèlent les recherches, les zones d'incertitude ou de controverse, et les expériences des personnes transidentifiées et des détransitionneurs.",
     "empty": "Aucun sujet n’a encore été publié.",
     "searchPlaceholder": "Rechercher des sujets...",
     "resultCount": "{count, plural, one {# résultat} other {# résultats}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# article} other {# articles}}",
     "hubsHeading": "Pôles thématiques",
     "allArticlesHeading": "Tous les sujets et articles",
-    "backToTopics": "Retour aux sujets"
+    "backToTopics": "Retour aux sujets",
+    "sections": {
+      "start": {
+        "title": "Commencer ici",
+        "intro": "Ce qu'est la détransition, sa fréquence, et les termes utilisés dans le wiki."
+      },
+      "believing": {
+        "title": "Croire",
+        "intro": "Les idées, récits et espaces en ligne qui amènent beaucoup de personnes à interpréter leur détresse comme liée au genre."
+      },
+      "underneath": {
+        "title": "Sous la surface",
+        "intro": "Ce que les détransitionneurs découvrent souvent sous leur dysphorie : traumatismes, autisme, sexualité, sexisme et santé mentale."
+      },
+      "transitioning": {
+        "title": "Transitionner",
+        "intro": "Transition sociale, hormones et chirurgie, et les conditions du consentement."
+      },
+      "doubt": {
+        "title": "Doute",
+        "intro": "Pourquoi les gens s'arrêtent : détresse persistante, prises de conscience et nouvelles explications."
+      },
+      "comingBack": {
+        "title": "Revenir",
+        "intro": "Arrêter les hormones, trouver des soins, et détransitionner socialement et légalement."
+      },
+      "whatRemains": {
+        "title": "Ce qui reste",
+        "intro": "Les changements permanents et comment les vivre au quotidien."
+      },
+      "healing": {
+        "title": "Guérison",
+        "intro": "Deuil, rétablissement, dépasser la dysphorie, et l'aide qui facilite le processus."
+      },
+      "family": {
+        "title": "Famille, partenaires et écoles",
+        "intro": "Parents, partenaires, frères et sœurs, enseignants, et ce qu'ils traversent."
+      },
+      "biggerPicture": {
+        "title": "La situation globale",
+        "intro": "Histoire, preuves, politiques et scandales derrière la médecine du genre chez les jeunes, et le traitement médiatique."
+      },
+      "lawAndRights": {
+        "title": "Droit et procès",
+        "intro": "Procès de détransitionneurs, réflexions sur les recours juridiques, et lois sur le sexe et l'identité de genre dans le monde."
+      },
+      "ideas": {
+        "title": "Idées et débats",
+        "intro": "Croyances sur l'identité de genre, féminisme, orientation sexuelle et les débats plus larges sur le sexe et le genre."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Suggérer un sujet, un article ou une amélioration",

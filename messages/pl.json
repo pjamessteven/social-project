@@ -2267,6 +2267,7 @@
     "title": "Poznaj tematy związane z detranzycją",
     "description": "Pogłębione artykuły o płci, tożsamości i detranzycji.",
     "description2": "Każdy artykuł przedstawia, co pokazują badania i gdzie dowody są słabe lub sporne, z linkami do źródeł oraz do osobistych doświadczeń osób identyfikujących się jako trans i osób po detranzycji.",
+    "intro": "Szczegółowe artykuły na temat płci, tożsamości i detransycji: co pokazują badania, gdzie dowody są słabe lub kwestionowane oraz doświadczenia osób transpłciowych i detransitionerów.",
     "empty": "Nie opublikowano jeszcze żadnych tematów.",
     "searchPlaceholder": "Szukaj tematów...",
     "resultCount": "{count, plural, one {# wynik} few {# wyniki} many {# wyników} other {# wyniku}}",
@@ -2279,7 +2280,57 @@
     "articleCount": "{count, plural, one {# artykuł} few {# artykuły} other {# artykułów}}",
     "hubsHeading": "Działy tematyczne",
     "allArticlesHeading": "Wszystkie tematy i artykuły",
-    "backToTopics": "Wróć do tematów"
+    "backToTopics": "Wróć do tematów",
+    "sections": {
+      "start": {
+        "title": "Zacznij tutaj",
+        "intro": "Czym jest detranzycja, jak często występuje i terminy używane w całym wiki."
+      },
+      "believing": {
+        "title": "Wierzenie",
+        "intro": "Idee, historie i przestrzenie online, które prowadzą wiele osób do interpretowania swojego cierpienia przez pryzmat płci."
+      },
+      "underneath": {
+        "title": "U podłoża",
+        "intro": "Co detranzycjoniści często odkrywają pod swoją dysforią: trauma, autyzm, seksualność, seksizm i zdrowie psychiczne."
+      },
+      "transitioning": {
+        "title": "Tranzycja",
+        "intro": "Tranzycja społeczna, hormony i operacje, oraz jak udzielana jest na nie zgoda."
+      },
+      "doubt": {
+        "title": "Wątpliwości",
+        "intro": "Dlaczego ludzie przestają: utrzymujące się cierpienie, momenty olśnienia i nowe wyjaśnienia."
+      },
+      "comingBack": {
+        "title": "Powrót",
+        "intro": "Zaprzestanie przyjmowania hormonów, znalezienie opieki oraz detranzycja społeczna i prawna."
+      },
+      "whatRemains": {
+        "title": "Co pozostaje",
+        "intro": "Trwałe zmiany i jak ludzie z nimi żyją."
+      },
+      "healing": {
+        "title": "Leczenie",
+        "intro": "Żałoba, powrót do zdrowia i przezwyciężanie dysforii, oraz pomoc, która to ułatwia."
+      },
+      "family": {
+        "title": "Rodzina, partnerzy i szkoły",
+        "intro": "Rodzice, partnerzy, rodzeństwo i nauczyciele, oraz przez co przechodzą."
+      },
+      "biggerPicture": {
+        "title": "Szerszy obraz",
+        "intro": "Historia, dowody, polityka i skandale stojące za medycyną genderową młodzieży oraz jak media to relacjonują."
+      },
+      "lawAndRights": {
+        "title": "Prawo i pozwy",
+        "intro": "Pozwy detranzycjonistów, rozważania o działaniach prawnych oraz prawo dotyczące płci i tożsamości płciowej na świecie."
+      },
+      "ideas": {
+        "title": "Idee i debaty",
+        "intro": "Przekonania o tożsamości płciowej, feminizm, orientacja seksualna i szersze argumenty dotyczące płci i gender."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Zaproponuj temat, artykuł lub poprawkę",

@@ -1,30 +1,15 @@
 import { IntroWithSeeAlso } from "@/app/components/content/IntroWithSeeAlso";
-import { TopicHubAccordion } from "@/app/components/content/TopicHubAccordion";
 import {
   type TopicSearchEntry,
   TopicsSearch,
 } from "@/app/components/content/TopicsSearch";
 import TopicSuggestForm from "@/app/components/TopicSuggestForm";
-import { LinkCard } from "@/app/components/ui/card";
 import { PAGE_TITLE } from "@/app/components/ui/typography";
 import type { LocalizedTopicNode } from "@/app/lib/pages";
 import { getLocalizedPageTree } from "@/app/lib/pages";
+import { TOPIC_SECTIONS } from "@/app/lib/topic-sections";
 import { buildLocalizedAlternates, safeJsonLd, SITE_URL } from "@/app/lib/seo";
 import { getPathname } from "@/i18n/routing";
-import {
-  ArrowRight,
-  BookOpen,
-  Fingerprint,
-  HeartHandshake,
-  IdCard,
-  Lightbulb,
-  type LucideIcon,
-  Megaphone,
-  MessagesSquare,
-  Puzzle,
-  RotateCcw,
-  Stethoscope,
-} from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
@@ -78,20 +63,6 @@ export async function generateMetadata({
   };
 }
 
-// Icons for the top-level hub cards, keyed by default-locale path. New hubs
-// fall back to a generic book.
-const HUB_ICONS: Record<string, LucideIcon> = {
-  "causes-and-correlates": Puzzle,
-  communities: MessagesSquare,
-  detransition: RotateCcw,
-  feminism: Megaphone,
-  "gender-identity-beliefs": Fingerprint,
-  "medical-transition": Stethoscope,
-  "parents-and-families": HeartHandshake,
-  "reasons-for-detransition": Lightbulb,
-  "social-transition": IdCard,
-};
-
 // Display order of the top-level hubs (cards and the full list), keyed by
 // default-locale path: detransition itself first, then transition and
 // identity, then wider context. Hubs not listed follow alphabetically.
@@ -112,13 +83,6 @@ function hubRank(path: string): number {
   return index === -1 ? HUB_ORDER.length : index;
 }
 
-function countDescendants(node: LocalizedTopicNode): number {
-  return node.children.reduce(
-    (total, child) => total + 1 + countDescendants(child),
-    0,
-  );
-}
-
 // Every topic in reading order, with its ancestors' titles, for the search.
 function flattenTree(
   tree: LocalizedTopicNode[],
@@ -136,255 +100,72 @@ function flattenTree(
   ]);
 }
 
-function HubCards({
+/**
+ * The landing page's curated sections (see TOPIC_SECTIONS): each a heading,
+ * a one-line intro and its pages in reading order.
+ */
+function TopicSections({
   tree,
   locale,
-  articleCount,
+  t,
 }: {
   tree: LocalizedTopicNode[];
   locale: string;
-  articleCount: (count: number) => string;
+  t: Awaited<ReturnType<typeof getTranslations<"topicsPage">>>;
 }) {
+  const byPath = new Map<string, LocalizedTopicNode>();
+  const collect = (nodes: LocalizedTopicNode[]) => {
+    for (const node of nodes) {
+      byPath.set(node.path, node);
+      collect(node.children);
+    }
+  };
+  collect(tree);
+
   return (
-    <div className="not-prose mb-24 hidden grid-cols-2 gap-4 md:grid lg:grid-cols-3">
-      {tree.map((node) => {
-        const Icon = HUB_ICONS[node.path] ?? BookOpen;
+    <div className="not-prose mt-10 space-y-10">
+      {TOPIC_SECTIONS.map((section) => {
+        const nodes = section.paths
+          .map((path) => byPath.get(path))
+          .filter((node): node is LocalizedTopicNode => Boolean(node));
+        if (!nodes.length) return null;
         return (
-          <LinkCard
-            key={node.path}
-            href={`/${locale}/topics/${node.localizedPath}`}
-          >
-            <h2 className="text-lg leading-snug font-semibold">{node.title}</h2>
-            {node.summary && (
-              <p className="text-muted-foreground mt-2 text-sm leading-relaxed">
-                {node.summary}
-              </p>
-            )}
-            {/* The icon shares the bottom row with the count, so it sits in
-                the corner without ever overlapping the summary. */}
-            <div className="mt-auto flex items-end justify-between gap-3 pt-3">
-              <span className="text-muted-foreground group-hover:text-foreground flex items-center gap-1 text-xs font-medium">
-                {articleCount(countDescendants(node) + 1)}
-                <ArrowRight
-                  className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                  aria-hidden
-                />
-              </span>
-              <Icon
-                className="text-foreground -mr-1 -mb-1 h-10 w-10 shrink-0 opacity-[0.12] transition-opacity group-hover:opacity-[0.22]"
-                strokeWidth={1.5}
-                aria-hidden
-              />
-            </div>
-          </LinkCard>
+          <section key={section.key} aria-labelledby={`section-${section.key}`}>
+            <h2
+              id={`section-${section.key}`}
+              className="text-foreground text-2xl leading-tight font-bold"
+            >
+              {t(`sections.${section.key}.title`)}
+            </h2>
+            <p className="text-muted-foreground mt-1 text-base">
+              {t(`sections.${section.key}.intro`)}
+            </p>
+            <ul className="border-border mt-3 max-w-3xl space-y-3 border-t pt-4">
+              {nodes.map((node) => (
+                <li key={node.path}>
+                  <a
+                    href={`/${locale}/topics/${node.localizedPath}`}
+                    className="group block"
+                    title={node.summary ?? undefined}
+                  >
+                    <span className="block text-base leading-snug font-semibold decoration-1 underline-offset-4 group-hover:underline">
+                      {node.title}
+                    </span>
+                    {node.summary && (
+                      <p className="text-muted-foreground mt-0.5 text-sm leading-relaxed">
+                        {node.summary}
+                      </p>
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
         );
       })}
     </div>
   );
 }
-
-// Rough rendered height of an index entry, in "article rows": an article
-// with its two-line summary is one row; each nested entry (one-line summary)
-// about half.
-function entryWeight(node: LocalizedTopicNode, depth = 2): number {
-  const own = depth === 2 ? 1 : 0.55;
-  return node.children.reduce(
-    (total, child) => total + entryWeight(child, depth + 1),
-    own,
-  );
-}
-
-/**
- * Splits `weights` (in order) into at most `columns` contiguous runs whose
- * largest total is as small as possible, and returns the index each run
- * after the first starts at. Lists are short, so a simple DP is plenty.
- */
-function balancedColumnStarts(weights: number[], columns: number): number[] {
-  const n = weights.length;
-  const k = Math.min(columns, n);
-  if (k <= 1) return [];
-  const prefix = [0];
-  for (const weight of weights) prefix.push(prefix[prefix.length - 1] + weight);
-  // best[c][i]: smallest possible tallest column putting the first i entries
-  // into c columns; cut[c][i]: where the last of those columns starts.
-  const best = Array.from({ length: k + 1 }, () => Array(n + 1).fill(Infinity));
-  const cut = Array.from({ length: k + 1 }, () => Array(n + 1).fill(0));
-  best[0][0] = 0;
-  for (let c = 1; c <= k; c++) {
-    for (let i = c; i <= n; i++) {
-      for (let j = c - 1; j < i; j++) {
-        const tallest = Math.max(best[c - 1][j], prefix[i] - prefix[j]);
-        if (tallest < best[c][i]) {
-          best[c][i] = tallest;
-          cut[c][i] = j;
-        }
-      }
-    }
-  }
-  const starts: number[] = [];
-  for (let c = k, i = n; c > 1; c--) {
-    i = cut[c][i];
-    starts.unshift(i);
-  }
-  return starts;
-}
-
-/**
- * One hub in the "All articles" index: the hub's title and summary, then its
- * articles in columns. For hubs with nested articles the column split is
- * chosen here (keeping reading order, never splitting a family) rather than
- * left to the browser's height balancing, which made lopsided or empty
- * columns. Flat hubs use a grid: their items are similar heights, so rows
- * line up.
- * Detail steps down with depth: articles get a two-line summary, and every
- * nested entry below them one line. Clamped summaries show in full on hover.
- */
-function HubIndexSection({
-  node,
-  locale,
-}: {
-  node: LocalizedTopicNode;
-  locale: string;
-}) {
-  const nested = node.children.some((child) => child.children.length > 0);
-  const weights = node.children.map((child) => entryWeight(child));
-  const twoColumnStarts = balancedColumnStarts(weights, 2);
-  const threeColumnStarts = balancedColumnStarts(weights, 3);
-  // From xl the three columns are real containers (one list each), so the
-  // split is exactly the balanced one in every browser. Below xl those lists
-  // are `display: contents` and their items flow into a 2-column multicol,
-  // with a forced break where the balanced 2-column split starts (browsers
-  // that ignore it just balance by height, which can't leave a column empty).
-  const columnGroups = [0, ...threeColumnStarts].map((start, column) =>
-    node.children
-      .map((child, index) => ({ child, index }))
-      .slice(start, threeColumnStarts[column] ?? node.children.length),
-  );
-  const href = `/${locale}/topics/${node.localizedPath}`;
-  const Icon = HUB_ICONS[node.path] ?? BookOpen;
-  return (
-    <TopicHubAccordion
-      id={node.path}
-      title={node.title}
-      summary={node.summary}
-      icon={
-        <Icon
-          className="text-foreground h-14 w-14 shrink-0 opacity-[0.12]"
-          strokeWidth={1.5}
-          aria-hidden
-        />
-      }
-      desktopHeader={
-        // Title and summary form one link target; hovering anywhere in it
-        // underlines the title.
-        <a href={href} className="group block max-w-4xl">
-          <h3 className="text-xl leading-snug font-semibold decoration-1 underline-offset-4 group-hover:underline">
-            {node.title}
-          </h3>
-          {node.summary && (
-            <p className="text-muted-foreground mt-1 text-base">
-              {node.summary}
-            </p>
-          )}
-        </a>
-      }
-    >
-      {/* On mobile the header toggles the panel, so the hub's own page is
-          the panel's first entry. */}
-      <a
-        href={href}
-        className="mb-6 block text-base leading-snug font-semibold decoration-1 underline-offset-4 hover:underline md:hidden"
-      >
-        {node.title}
-        <ArrowRight
-          className="ml-1.5 inline h-4 w-4 align-[-0.15em] rtl:rotate-180"
-          aria-hidden
-        />
-      </a>
-      {node.children.length > 0 &&
-        (nested ? (
-          <div className="border-border gap-x-10 md:mt-5 md:columns-2 md:border-t md:pt-6 xl:grid xl:columns-auto xl:grid-cols-3 xl:items-start">
-            {columnGroups.map((group) => (
-              <ul
-                key={group[0].child.path}
-                className="contents xl:block xl:min-w-0"
-              >
-                {group.map(({ child, index }) => (
-                  <li
-                    key={child.path}
-                    className={`mb-6 break-inside-avoid ${
-                      twoColumnStarts.includes(index)
-                        ? "md:max-xl:break-before-column"
-                        : ""
-                    }`}
-                  >
-                    <IndexEntry node={child} locale={locale} depth={2} />
-                  </li>
-                ))}
-              </ul>
-            ))}
-          </div>
-        ) : (
-          <ul className="border-border grid grid-cols-1 items-start gap-x-10 gap-y-6 md:mt-5 md:grid-cols-2 md:border-t md:pt-6 xl:grid-cols-3">
-            {node.children.map((child) => (
-              <li key={child.path}>
-                <IndexEntry node={child} locale={locale} depth={2} />
-              </li>
-            ))}
-          </ul>
-        ))}
-    </TopicHubAccordion>
-  );
-}
-
-function IndexEntry({
-  node,
-  locale,
-  depth,
-}: {
-  node: LocalizedTopicNode;
-  locale: string;
-  /** 2 = article under a hub, 3+ = nested under it. */
-  depth: number;
-}) {
-  const summaryClass =
-    depth === 2
-      ? "text-muted-foreground mt-0.5 line-clamp-2 text-sm leading-relaxed"
-      : "text-muted-foreground mt-0.5 line-clamp-1 text-sm";
-  return (
-    <>
-      <a
-        href={`/${locale}/topics/${node.localizedPath}`}
-        className="group block"
-        title={node.summary ?? undefined}
-      >
-        <span
-          className={`block leading-snug decoration-1 underline-offset-4 group-hover:underline ${
-            depth === 2 ? "text-base font-semibold" : "text-sm font-semibold"
-          }`}
-        >
-          {node.title}
-        </span>
-        {node.summary && <p className={summaryClass}>{node.summary}</p>}
-      </a>
-      {node.children.length > 0 && (
-        // A thin rule down the side ties each level to its parent.
-        <ul className="border-muted-foreground/25 mt-3 ml-0.5 space-y-3 border-l pl-3">
-          {node.children.map((child) => (
-            <li key={child.path}>
-              <IndexEntry node={child} locale={locale} depth={depth + 1} />
-            </li>
-          ))}
-        </ul>
-      )}
-    </>
-  );
-}
-
-// Section labels stay small and muted so the page title, hub cards and
-// article titles carry the hierarchy.
-const SECTION_HEADING =
-  "not-prose text-muted-foreground mb-6 text-sm font-semibold tracking-wide uppercase";
 
 export default async function TopicsHubPage({
   params,
@@ -438,19 +219,18 @@ export default async function TopicsHubPage({
       {/* Wider than the 48rem app column from lg: a viewport-relative width
           centred by the flex parent, so it never overflows the viewport. */}
       <div className="lg:flex lg:justify-center">
-        <div className="prose dark:prose-invert pb-16 lg:w-[min(70rem,calc(100vw_-_3rem))] lg:max-w-none lg:shrink-0 lg:pt-8">
+        <div className="prose dark:prose-invert pb-10 lg:w-[min(70rem,calc(100vw_-_3rem))] lg:max-w-none lg:shrink-0 lg:pt-8">
           <header>
             <h1 className={PAGE_TITLE}>{t("title")}</h1>
             <IntroWithSeeAlso
-              className="mt-2 mb-12"
+              className="mt-2 mb-1"
               title={tStories("seeAlso.title")}
               links={seeAlso}
             >
               {/* Same paragraph styling as the studies hub intro. */}
-              <div className="text-muted-foreground space-y-3 text-base leading-relaxed">
-                <p>{t("description")}</p>
-                <p>{t("description2")}</p>
-              </div>
+              <p className="text-muted-foreground text-base leading-relaxed">
+                {t("intro")}
+              </p>
               {/* Under the description, beside the See also links, so the
                 taller link column doesn't leave a gap above it. The form's
                 own bottom margin is dropped: the intro spaces itself. */}
@@ -463,34 +243,7 @@ export default async function TopicsHubPage({
             <p className="text-muted-foreground">{t("empty")}</p>
           ) : (
             <TopicsSearch entries={flattenTree(tree, locale)}>
-              {/* Mobile gets the hubs as the accordion below instead of cards. */}
-              <HubCards
-                tree={tree}
-                locale={locale}
-                articleCount={(count) => t("articleCount", { count })}
-              />
-              {/* On very wide screens the index reaches past the page
-                  column (there's room: the column is capped at 70rem) so its
-                  three columns get a comfortable line length. */}
-              {/* A full-bleed band sets the index apart from the hub cards:
-                  a top rule and a muted gradient fading out below it, like
-                  the start page's. The page scroller clips its overflow. */}
-              <div className="not-prose relative isolate -mb-16 pt-12 pb-16 md:pt-11 2xl:-mx-24">
-                <div
-                  aria-hidden
-                  className="from-secondary/50 absolute top-0 -left-[5000px] -z-10 h-[32rem] w-[10000px] border-t bg-linear-to-b to-transparent"
-                />
-                <h2 className="mb-3 text-2xl leading-tight font-bold md:mb-10">
-                  {t("allArticlesHeading")}:
-                </h2>
-                {tree.map((node) => (
-                  <HubIndexSection
-                    key={node.path}
-                    node={node}
-                    locale={locale}
-                  />
-                ))}
-              </div>
+              <TopicSections tree={tree} locale={locale} t={t} />
             </TopicsSearch>
           )}
         </div>

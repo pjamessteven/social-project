@@ -2265,6 +2265,7 @@
     "title": "Raziščite teme, povezane z detranzicijo",
     "description": "Poglobljeni članki o spolu, identiteti in detranziciji.",
     "description2": "Vsak članek predstavi, kaj kažejo raziskave in kje so dokazi šibki ali sporni, s povezavami do virov in do osebnih izkušenj oseb, ki se identificirajo kot trans, in oseb, ki so detranzicionirale.",
+    "intro": "Poglobljeni članki o spolu, identiteti in detransiciji: kaj kažejo raziskave, kje so dokazi šibki ali sporni ter izkušnje transidentificiranih oseb in detransicionistov.",
     "empty": "Objavljena ni še nobena tema.",
     "searchPlaceholder": "Išči teme...",
     "resultCount": "{count, plural, one {# zadetek} two {# zadetka} few {# zadetki} other {# zadetkov}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# članek} two {# članka} few {# članki} other {# člankov}}",
     "hubsHeading": "Tematska središča",
     "allArticlesHeading": "Vse teme in članki",
-    "backToTopics": "Nazaj na teme"
+    "backToTopics": "Nazaj na teme",
+    "sections": {
+      "start": {
+        "title": "Začnite tukaj",
+        "intro": "Kaj pomeni detransicija, kako pogosto se zgodi in izrazi, ki se uporabljajo po celotnem wikiju."
+      },
+      "believing": {
+        "title": "Verovanje",
+        "intro": "Ideje, zgodbe in spletni prostori, zaradi katerih mnogi svojo stisko razumejo kot vprašanje spola."
+      },
+      "underneath": {
+        "title": "Pod površjem",
+        "intro": "Kaj detransicionerji pogosto odkrijejo pod svojo disforijo: travma, avtizem, spolnost, seksizem in duševno zdravje."
+      },
+      "transitioning": {
+        "title": "Prehod",
+        "intro": "Socialni prehod, hormoni in operacije ter kako se do njih dá soglasje."
+      },
+      "doubt": {
+        "title": "Dvom",
+        "intro": "Zakaj ljudje nehajo: stiska, ki je ostala, trenutki spoznanja in nove razlage."
+      },
+      "comingBack": {
+        "title": "Vrnitev",
+        "intro": "Ustavitev hormonov, iskanje oskrbe ter socialna in pravna detransicija."
+      },
+      "whatRemains": {
+        "title": "Kaj ostane",
+        "intro": "Trajne spremembe in kako ljudje živijo z njimi."
+      },
+      "healing": {
+        "title": "Zdravljenje",
+        "intro": "Žalovanje, okrevanje in premagovanje disforije ter pomoč, ki to olajša."
+      },
+      "family": {
+        "title": "Družina, partnerji in šole",
+        "intro": "Starši, partnerji, sorojenci in učitelji ter kaj vse preživijo."
+      },
+      "biggerPicture": {
+        "title": "Širša slika",
+        "intro": "Zgodovina, dokazi, politika in škandali mladostniške spolne medicine ter kako jo mediji pokrivajo."
+      },
+      "lawAndRights": {
+        "title": "Pravo in tožbe",
+        "intro": "Tožbe detransicionerjev, razmišljanje o pravnih korakih ter zakonodaja o spolu in spolni identiteti po svetu."
+      },
+      "ideas": {
+        "title": "Ideje in debate",
+        "intro": "Prepričanja o spolni identiteti, feminizem, spolna usmerjenost in širše razprave o spolu in spolu."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Predlagajte temo, članek ali izboljšavo",

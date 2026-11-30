@@ -2265,6 +2265,7 @@
     "title": "Explore Topics Related to Detransition",
     "description": "In-depth articles on gender, identity and detransition.",
     "description2": "Each sets out what the research shows and where the evidence is weak or disputed, with links to sources and the personal experiences of trans-identified people and detransitioners.",
+    "intro": "In-depth articles on gender, identity and detransition: what the research shows, where the evidence is weak or disputed, and the experiences of trans-identified people and detransitioners.",
     "empty": "No topics have been published yet.",
     "searchPlaceholder": "Search topics...",
     "resultCount": "{count, plural, one {# result} other {# results}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# article} other {# articles}}",
     "hubsHeading": "Topic hubs",
     "allArticlesHeading": "All topics and articles",
-    "backToTopics": "Back to topics"
+    "backToTopics": "Back to topics",
+    "sections": {
+      "start": {
+        "title": "Start here",
+        "intro": "What detransition means, how often it happens, and the terms used across the wiki."
+      },
+      "believing": {
+        "title": "Believing",
+        "intro": "The ideas, stories and online spaces that lead many people to understand their distress as gender."
+      },
+      "underneath": {
+        "title": "Underneath",
+        "intro": "What detransitioners often find beneath their dysphoria: trauma, autism, sexuality, sexism and mental health."
+      },
+      "transitioning": {
+        "title": "Transitioning",
+        "intro": "Social transition, hormones and surgery, and how consent to them is given."
+      },
+      "doubt": {
+        "title": "Doubt",
+        "intro": "Why people stop: distress that persisted, moments of realisation, and new explanations."
+      },
+      "comingBack": {
+        "title": "Coming back",
+        "intro": "Stopping hormones, finding care, and detransitioning socially and legally."
+      },
+      "whatRemains": {
+        "title": "What remains",
+        "intro": "Changes that last, and how people live with them."
+      },
+      "healing": {
+        "title": "Healing",
+        "intro": "Grief, recovery and getting past dysphoria, and the help that makes it easier."
+      },
+      "family": {
+        "title": "Family, partners and schools",
+        "intro": "Parents, partners, siblings and teachers, and what they go through."
+      },
+      "biggerPicture": {
+        "title": "The bigger picture",
+        "intro": "The history, evidence, policy and scandals behind youth gender medicine, and how the media covers it."
+      },
+      "lawAndRights": {
+        "title": "Law and lawsuits",
+        "intro": "Detransitioner lawsuits, thinking about legal action, and sex and gender identity law around the world."
+      },
+      "ideas": {
+        "title": "Ideas and debates",
+        "intro": "Gender identity beliefs, feminism, sexual orientation and the wider arguments about sex and gender."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Suggest a Topic, Article or Improvement",

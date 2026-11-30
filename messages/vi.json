@@ -2265,6 +2265,7 @@
     "title": "Khám phá các chủ đề liên quan đến detransition",
     "description": "Các bài viết chuyên sâu về giới, bản dạng và detransition.",
     "description2": "Mỗi bài viết trình bày những gì nghiên cứu cho thấy và chỗ nào bằng chứng còn yếu hoặc gây tranh cãi, kèm liên kết đến các nguồn và trải nghiệm cá nhân của những người tự nhận là chuyển giới và những người đã detransition.",
+    "intro": "Các bài viết chuyên sâu về giới tính, bản dạng và quá trình dừng chuyển giới: những phát hiện từ nghiên cứu, những bằng chứng còn yếu hoặc gây tranh cãi, và trải nghiệm của người chuyển giới và người dừng chuyển giới.",
     "empty": "Chưa có chủ đề nào được xuất bản.",
     "searchPlaceholder": "Tìm kiếm chủ đề...",
     "resultCount": "{count, plural, other {# kết quả}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, other {# bài viết}}",
     "hubsHeading": "Trung tâm chủ đề",
     "allArticlesHeading": "Tất cả chủ đề và bài viết",
-    "backToTopics": "Quay lại các chủ đề"
+    "backToTopics": "Quay lại các chủ đề",
+    "sections": {
+      "start": {
+        "title": "Bắt đầu tại đây",
+        "intro": "Ý nghĩa của việc hủy chuyển giới, tần suất xảy ra và các thuật ngữ được sử dụng trên wiki."
+      },
+      "believing": {
+        "title": "Niềm tin",
+        "intro": "Những ý tưởng, câu chuyện và không gian trực tuyến khiến nhiều người hiểu nỗi đau của mình là vấn đề giới tính."
+      },
+      "underneath": {
+        "title": "Ẩn sâu bên dưới",
+        "intro": "Những gì người hủy chuyển giới thường tìm thấy dưới chứng rối loạn giới tính: chấn thương, tự kỷ, xu hướng tình dục, phân biệt giới tính và sức khỏe tâm thần."
+      },
+      "transitioning": {
+        "title": "Chuyển giới",
+        "intro": "Chuyển đổi xã hội, hormone và phẫu thuật, và cách đồng thuận với chúng được đưa ra."
+      },
+      "doubt": {
+        "title": "Nghi ngờ",
+        "intro": "Lý do mọi người dừng lại: nỗi đau dai dẳng, khoảnh khắc nhận ra và những giải thích mới."
+      },
+      "comingBack": {
+        "title": "Trở lại",
+        "intro": "Ngừng hormone, tìm kiếm chăm sóc và hủy chuyển giới về mặt xã hội và pháp lý."
+      },
+      "whatRemains": {
+        "title": "Những gì còn lại",
+        "intro": "Những thay đổi kéo dài và cách mọi người sống chung với chúng."
+      },
+      "healing": {
+        "title": "Chữa lành",
+        "intro": "Đau buồn, phục hồi và vượt qua rối loạn giới tính, cùng sự trợ giúp giúp dễ dàng hơn."
+      },
+      "family": {
+        "title": "Gia đình, bạn đời và trường học",
+        "intro": "Cha mẹ, bạn đời, anh chị em và giáo viên, cùng những gì họ trải qua."
+      },
+      "biggerPicture": {
+        "title": "Bức tranh tổng thể",
+        "intro": "Lịch sử, bằng chứng, chính sách và scandal đằng sau y học giới tính trẻ em, và cách truyền thông đưa tin."
+      },
+      "lawAndRights": {
+        "title": "Luật pháp và kiện tụng",
+        "intro": "Vụ kiện của người hủy chuyển giới, suy nghĩ về hành động pháp lý, và luật giới tính và bản dạng giới trên toàn thế giới."
+      },
+      "ideas": {
+        "title": "Ý tưởng và tranh luận",
+        "intro": "Niềm tin về bản dạng giới, nữ quyền, xu hướng tình dục và các cuộc tranh luận rộng hơn về giới tính."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Đề xuất chủ đề, bài viết hoặc cải tiến",

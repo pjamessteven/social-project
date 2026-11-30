@@ -6,6 +6,7 @@ import TopicSuggestForm from "@/app/components/TopicSuggestForm";
 import { PAGE_TITLE } from "@/app/components/ui/typography";
 import { isAdmin } from "@/app/lib/auth/auth";
 import { renderWikiMarkdown } from "@/app/lib/markdown";
+import { TOPIC_SECTIONS } from "@/app/lib/topic-sections";
 import {
   buildLocalizedPath,
   findPageByFinalSegment,
@@ -330,7 +331,21 @@ export default async function WikiTopicPage({
     title: localizedTitle(child, locale),
     summary: localizedSummary(child, locale),
   }));
-  const siblingItems = siblings.slice(0, 12).map((sibling) => ({
+  // Pages in a landing-page section list that section's other pages (under
+  // the section's title) instead of their folder siblings, so the sidebar
+  // matches the /topics landing page.
+  const section = TOPIC_SECTIONS.find((s) => s.paths.includes(page.path));
+  const byPath = new Map(published.map((entry) => [entry.page.path, entry]));
+  const related = section
+    ? section.paths
+        .filter((path) => path !== page.path)
+        .map((path) => byPath.get(path))
+        .filter((entry): entry is NonNullable<typeof entry> => Boolean(entry))
+    : siblings.slice(0, 12);
+  const relatedHeading = section
+    ? t(`sections.${section.key}.title`)
+    : t("relatedPages");
+  const siblingItems = related.map((sibling) => ({
     key: String(sibling.page.id),
     href: `/${locale}/topics/${buildLocalizedPath(sibling, byId, locale)}`,
     title: localizedTitle(sibling, locale),
@@ -409,7 +424,7 @@ export default async function WikiTopicPage({
               {siblingItems.length > 0 && (
                 <PageLinkList
                   compact
-                  heading={t("relatedPages")}
+                  heading={relatedHeading}
                   items={siblingItems}
                 />
               )}
@@ -544,7 +559,7 @@ export default async function WikiTopicPage({
                 )}
                 {siblingItems.length > 0 && (
                   <PageLinkList
-                    heading={t("relatedPages")}
+                    heading={relatedHeading}
                     items={siblingItems}
                   />
                 )}

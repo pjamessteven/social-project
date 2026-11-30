@@ -2265,6 +2265,7 @@
     "title": "Tutustu detransitioon liittyviin aiheisiin",
     "description": "Perusteellisia artikkeleita sukupuolesta, identiteetistä ja detransitiosta.",
     "description2": "Jokainen artikkeli kertoo, mitä tutkimus osoittaa ja missä näyttö on heikkoa tai kiistanalaista, ja linkittää lähteisiin sekä transidentifioituneiden ja detransitioituneiden ihmisten omiin kokemuksiin.",
+    "intro": "Syvällisiä artikkeleita sukupuolesta, identiteetistä ja detransitiosta: mitä tutkimus osoittaa, missä todisteet ovat heikkoja tai kiisteltyjä sekä trans-identifioitujen ja detransitioituneiden kokemukset.",
     "empty": "Aiheita ei ole vielä julkaistu.",
     "searchPlaceholder": "Hae aiheita...",
     "resultCount": "{count, plural, one {# tulos} other {# tulosta}}",
@@ -2277,7 +2278,57 @@
     "articleCount": "{count, plural, one {# artikkeli} other {# artikkelia}}",
     "hubsHeading": "Aihealueet",
     "allArticlesHeading": "Kaikki aiheet ja artikkelit",
-    "backToTopics": "Takaisin aiheisiin"
+    "backToTopics": "Takaisin aiheisiin",
+    "sections": {
+      "start": {
+        "title": "Aloita tästä",
+        "intro": "Mitä detransitio tarkoittaa, kuinka usein se tapahtuu ja wikiä yleisesti käytetyt termit."
+      },
+      "believing": {
+        "title": "Uskominen",
+        "intro": "Ideat, tarinat ja verkkoalueet, jotka saavat monet ymmärtämään ahdistuksensa sukupuolen ongelmana."
+      },
+      "underneath": {
+        "title": "Pinnan alla",
+        "intro": "Mitä detransitioituneet usein löytävät dysforian takaa: trauma, autismi, seksuaalisuus, seksismi ja mielenterveys."
+      },
+      "transitioning": {
+        "title": "Transitio",
+        "intro": "Sosiaalinen transitio, hormonit ja leikkaukset sekä niihin suostumisen ehdot."
+      },
+      "doubt": {
+        "title": "Epäily",
+        "intro": "Miksi ihmiset lopettavat: jatkunut ahdistus, oivallushetket ja uudet selitykset."
+      },
+      "comingBack": {
+        "title": "Paluu",
+        "intro": "Hormonien lopettaminen, hoidon saaminen sekä sosiaalinen ja oikeudellinen detransitio."
+      },
+      "whatRemains": {
+        "title": "Mitä jää",
+        "intro": "Pysyvät muutokset ja niiden kanssa eläminen."
+      },
+      "healing": {
+        "title": "Parantuminen",
+        "intro": "Suru, toipuminen ja dysforian ylittäminen sekä siihen auttava tuki."
+      },
+      "family": {
+        "title": "Perhe, kumppanit ja koulut",
+        "intro": "Vanhemmat, kumppanit, sisarukset ja opettajat sekä heidän kokemuksensa."
+      },
+      "biggerPicture": {
+        "title": "Laajempi kuva",
+        "intro": "Nuorten sukupuolilääketieteen tausta: historia, tutkimus, politiikka ja skandaalit sekä median käsittely."
+      },
+      "lawAndRights": {
+        "title": "Laki ja oikeusjutut",
+        "intro": "Detransitioituneiden oikeusjutut, oikeustoimien harkinta sekä sukupuoli- ja sukupuoli-identiteettioikeus maailmalla."
+      },
+      "ideas": {
+        "title": "Ideat ja debatit",
+        "intro": "Sukupuoli-identiteetti uskomukset, feminismi, seksuaalinen suuntautuminen sekä laajemmat keskustelut sukupuolesta."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Ehdota aihetta, artikkelia tai parannusta",

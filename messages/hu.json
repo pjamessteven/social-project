@@ -2267,6 +2267,7 @@
     "title": "Fedezd fel a detranzícióhoz kapcsolódó témákat",
     "description": "Részletes cikkek a nemről, az identitásról és a detranzícióról.",
     "description2": "Minden cikk bemutatja, mit mutat a kutatás, és hol gyengék vagy vitatottak a bizonyítékok, hivatkozásokkal a forrásokra, valamint transzként identifikálódó emberek és detranzicionálók személyes tapasztalataira.",
+    "intro": "Mélyreható cikkek a nemről, identitásról és a detranzícióról: mit mutat a kutatás, hol gyenge vagy vitatott a bizonyíték, valamint a transzneműként azonosító és detranzíciót végző emberek tapasztalatai.",
     "empty": "Még nincsenek közzétett témák.",
     "searchPlaceholder": "Témák keresése...",
     "resultCount": "{count, plural, one {# találat} other {# találat}}",
@@ -2279,7 +2280,57 @@
     "articleCount": "{count, plural, other {# cikk}}",
     "hubsHeading": "Témakörök",
     "allArticlesHeading": "Összes téma és cikk",
-    "backToTopics": "Vissza a témákhoz"
+    "backToTopics": "Vissza a témákhoz",
+    "sections": {
+      "start": {
+        "title": "Kezdés",
+        "intro": "Mit jelent a detranzíció, milyen gyakran fordul elő, és a wiki által használt kifejezések."
+      },
+      "believing": {
+        "title": "Hitetlenség",
+        "intro": "Az ötletek, történetek és online közösségek, amelyek miatt sokan nemi identitásként értelmezik nehézségeiket."
+      },
+      "underneath": {
+        "title": "A felszín alatt",
+        "intro": "Amit a detranzíciót végzők gyakran találnak a diszfóriájuk mögött: trauma, autizmus, szexualitás, szexizmus és mentális egészség."
+      },
+      "transitioning": {
+        "title": "Tranzíció",
+        "intro": "Szociális tranzíció, hormonkezelés és műtétek, valamint a hozzájuk adott beleegyezés módja."
+      },
+      "doubt": {
+        "title": "Kétség",
+        "intro": "Miért állnak meg az emberek: tartós nehézségek, felismerések és új magyarázatok."
+      },
+      "comingBack": {
+        "title": "Visszatérés",
+        "intro": "Hormonok leállítása, megfelelő ellátás keresése, valamint szociális és jogi detranzíció."
+      },
+      "whatRemains": {
+        "title": "Ami megmarad",
+        "intro": "Tartós változások és az életük ezekkel."
+      },
+      "healing": {
+        "title": "Gyógyulás",
+        "intro": "Gyász, felépülés és a diszfória leküzdése, valamint a segítség, amely megkönnyíti."
+      },
+      "family": {
+        "title": "Család, partnerek és iskolák",
+        "intro": "Szülők, partnerek, testvérek és tanárok, valamint az ő tapasztalataik."
+      },
+      "biggerPicture": {
+        "title": "A nagyobb kép",
+        "intro": "A fiatalok nemi orvoslásának története, bizonyítékai, politikája és botrányai, valamint a média szerepe."
+      },
+      "lawAndRights": {
+        "title": "Jog és perek",
+        "intro": "Detranzíciót végzők perei, jogi lépések mérlegelése, valamint a nem és nemi identitás világszerte."
+      },
+      "ideas": {
+        "title": "Ötletek és viták",
+        "intro": "Nemi identitás hiedelmek, feminizmus, szexuális orientáció és a szélesebb viták a nemről."
+      }
+    }
   },
   "topicSuggestForm": {
     "submitTitle": "Javasolj témát, cikket vagy javítást",
